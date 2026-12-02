@@ -1045,6 +1045,32 @@ This gives a variadic operator on
  allows any ordering.
 \end_layout
 
+\begin_layout Standard
+Taking all entries of the tuple equal defines the external operation of 
+\emph on
+exponentiation
+\emph default
+:
+\begin_inset Formula 
+\[
+\mathbb{N}\times M\to M\mid(n,a)\mapsto a^{\odot n}=\bigodot\nolimits^{n}_{i=1}a.
+\]
+
+\end_inset
+
+The zeroth power is 
+\begin_inset Formula $a^{\odot0}=\mathds{1}$
+\end_inset
+
+.
+ When the operation is understood,
+ write 
+\begin_inset Formula $a^{n}$
+\end_inset
+
+.
+\end_layout
+
 \begin_layout Definition
 A 
 \emph on
@@ -1127,6 +1153,37 @@ Note that
 \end_inset
 
 The inverse is thus a unary operator.
+\end_layout
+
+\begin_layout Standard
+In a group 
+\begin_inset Formula $G$
+\end_inset
+
+,
+ inversion extends exponentiation to 
+\begin_inset Formula $\mathbb{Z}\times G\to G$
+\end_inset
+
+.
+ For 
+\begin_inset Formula $a:G$
+\end_inset
+
+ and 
+\begin_inset Formula $n:\mathbb{N}^{*}$
+\end_inset
+
+,
+ take the positive power of the inverse:
+\begin_inset Formula 
+\[
+a^{\odot(-n)}=(\neg a)^{\odot n}.
+\]
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1489,43 +1546,60 @@ for the repeated operations in the additive and multiplicative monoids,
 \end_layout
 
 \begin_layout Standard
-The natural powers of an element are the products of its repeated copies:
-\begin_inset Formula 
-\[
-\forall a:R,n:\mathbb{N}\mid a^{n}=\prod\nolimits^{n}_{i=1}a.
-\]
-
+Exponentiation in the additive group 
+\begin_inset Formula $(R,+)$
 \end_inset
 
-
-\end_layout
-
-\begin_layout Standard
-The corresponding 
+ gives 
 \emph on
-natural multiple
+integer scalar multiplication
 \emph default
- is defined by repeated addition:
+:
 \begin_inset Formula 
 \[
-\mathbb{N}\times R\to R\mid(n,a)\mapsto na=\sum\nolimits^{n}_{i=1}a.
+\mathbb{Z}\times R\to R\mid(k,a)\mapsto ka.
 \]
 
 \end_inset
 
-The first operand is a natural number.
- This operation already makes sense in an additive monoid.
- In a ring,
- distributivity gives 
-\begin_inset Formula $na=(n1)a$
+By distributivity,
+ 
+\begin_inset Formula $x\mapsto xa$
+\end_inset
+
+ is an additive group homomorphism.
+ It therefore preserves integer multiples,
+ giving 
+\begin_inset Formula $ka=(k1)a$
 \end_inset
 
 ,
  where 
-\begin_inset Formula $n1$
+\begin_inset Formula $1$
 \end_inset
 
- is the natural multiple of the multiplicative identity.
+ is the multiplicative identity of 
+\begin_inset Formula $R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Exponentiation in the multiplicative monoid 
+\begin_inset Formula $(R,\cdot)$
+\end_inset
+
+ gives the usual powers:
+\begin_inset Formula 
+\[
+\mathbb{N}\times R\to R\mid(n,a)\mapsto a^{n}.
+\]
+
+\end_inset
+
+The multiplicatively invertible elements form a group,
+ so their powers extend to integer exponents.
 \end_layout
 
 \begin_layout Definition
@@ -1564,14 +1638,6 @@ The right division of this multiplicative group extends to all numerators in
 
 \end_layout
 
-\begin_layout Definition
-A 
-\emph on
-field
-\emph default
- is a commutative division ring.
-\end_layout
-
 \begin_layout Standard
 A 
 \emph on
@@ -1595,6 +1661,26 @@ subring
 
  and 
 \begin_inset Formula $1:S$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+ring homomorphism
+\emph default
+ 
+\begin_inset Formula $f:R\to S$
+\end_inset
+
+ is a function that is a group homomorphism with respect to addition 
+\begin_inset Formula $+$
+\end_inset
+
+ and a monoid homomorphism with respect to multiplication 
+\begin_inset Formula $\cdot$
 \end_inset
 
 .
@@ -1645,21 +1731,9 @@ As such only 0 can be both nilpotent and idempotent.
 \begin_layout Definition
 A 
 \emph on
-ring homomorphism
+field
 \emph default
- 
-\begin_inset Formula $f:R\to S$
-\end_inset
-
- is a function that is a group homomorphism with respect to addition 
-\begin_inset Formula $+$
-\end_inset
-
- and a monoid homomorphism with respect to multiplication 
-\begin_inset Formula $\cdot$
-\end_inset
-
-.
+ is a commutative division ring.
 \end_layout
 
 \end_body
