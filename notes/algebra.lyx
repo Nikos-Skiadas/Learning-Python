@@ -198,7 +198,7 @@ Special operator cases include nullary operators (
 
 \begin_layout Standard
 Binary operators are usually written using infix notation such as 
-\begin_inset Formula $x\bullet y$
+\begin_inset Formula $x\odot y$
 \end_inset
 
  rather than functional notation of the form 
@@ -207,7 +207,7 @@ Binary operators are usually written using infix notation such as
 
 ,
  thus we also write 
-\begin_inset Formula $\bullet:A\times A\to A$
+\begin_inset Formula $\odot:A\times A\to A$
 \end_inset
 
 .
@@ -340,7 +340,7 @@ status open
 In what follows,
  symbols —
  like 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
  —
@@ -351,7 +351,7 @@ In what follows,
  will be defined,
  and a distinction with a subscript —
  like 
-\begin_inset Formula $\bullet_{A}$
+\begin_inset Formula $\odot_{A}$
 \end_inset
 
  —
@@ -591,7 +591,7 @@ magma
  with a binary operation
 \begin_inset Formula 
 \[
-\bullet:M\times M\to M\mid(a,b)\mapsto a\bullet b
+\odot:M\times M\to M\mid(a,b)\mapsto a\odot b
 \]
 
 \end_inset
@@ -606,7 +606,7 @@ that
 \begin_deeper
 \begin_layout Description
 closure 
-\begin_inset Formula $\forall a,b:M\mid a\bullet b:M$
+\begin_inset Formula $\forall a,b:M\mid a\odot b:M$
 \end_inset
 
 .
@@ -618,8 +618,8 @@ A subset
 \begin_inset Formula $N\subseteq M$
 \end_inset
 
- closed under the operaton 
-\begin_inset Formula $\bullet$
+ closed under the operation 
+\begin_inset Formula $\odot$
 \end_inset
 
  is a submagma of 
@@ -648,7 +648,7 @@ homorphism
 
 \begin_deeper
 \begin_layout Itemize
-\begin_inset Formula $\forall x,y:\dom f\mid f(x\bullet_{\dom f}y)=f(x)\bullet_{\codom f}f(y)$
+\begin_inset Formula $\forall x,y:\dom f\mid f(x\odot_{\dom f}y)=f(x)\odot_{\codom f}f(y)$
 \end_inset
 
 .
@@ -685,7 +685,7 @@ For a homomorphism
 \end_inset
 
  is injective,
- the same equation shows that its inverse on 
+ the preservation law also shows that its inverse on 
 \begin_inset Formula $f(\dom f)$
 \end_inset
 
@@ -717,7 +717,7 @@ semigroup
 \end_inset
 
  the operation 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
  of which is:
@@ -726,7 +726,7 @@ semigroup
 \begin_deeper
 \begin_layout Description
 associative 
-\begin_inset Formula $\forall a,b,c:S\mid(a\bullet b)\bullet c=a\bullet b\bullet c=a\bullet(b\bullet c)$
+\begin_inset Formula $\forall a,b,c:S\mid(a\odot b)\odot c=a\odot b\odot c=a\odot(b\odot c)$
 \end_inset
 
 .
@@ -736,6 +736,37 @@ associative
 \begin_layout Standard
 More succinctly,
  a semigroup is an associative magma.
+ The empty set is allowed as a magma and as a semigroup.
+\end_layout
+
+\begin_layout Standard
+A semigroup 
+\begin_inset Formula $S$
+\end_inset
+
+ is 
+\emph on
+left cancellative
+\emph default
+ or 
+\emph on
+right cancellative
+\emph default
+ if its operation satisfies the corresponding law:
+\begin_inset Formula 
+\[
+\forall a,b,c:S\mid\begin{aligned}a\odot b=a\odot c & \Longrightarrow b=c\qquad\text{(left)},\\
+b\odot a=c\odot a & \Longrightarrow b=c\qquad\text{(right)}.
+\end{aligned}
+\]
+
+\end_inset
+
+A semigroup satisfying both laws is 
+\emph on
+cancellative
+\emph default
+.
 \end_layout
 
 \begin_layout Definition
@@ -752,13 +783,13 @@ semigroup congruence
 \end_inset
 
  that is compatible with the semigroup operation 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
 .
  That is,
  
-\begin_inset Formula $\forall a,a^{\prime},b,b^{\prime}:S\mid a\sim b\wedge a^{\prime}\sim b^{\prime}\Longrightarrow a\bullet a^{\prime}\sim b\bullet b^{\prime}$
+\begin_inset Formula $\forall a,a^{\prime},b,b^{\prime}:S\mid a\sim b\wedge a^{\prime}\sim b^{\prime}\Longrightarrow a\odot a^{\prime}\sim b\odot b^{\prime}$
 \end_inset
 
  .
@@ -780,18 +811,18 @@ Like any equivalence relation,
 \end_inset
 
 and the semigroup operation 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
  induces a binary operation 
-\begin_inset Formula $\bullet_{\sim}$
+\begin_inset Formula $\odot_{\sim}$
 \end_inset
 
  on the congruence classes.
  
 \begin_inset Formula 
 \[
-\forall a,b:S\mid[a]\bullet_{\sim}[b]=[a\bullet b].
+\forall a,b:S\mid[a]\odot_{\sim}[b]=[a\odot b].
 \]
 
 \end_inset
@@ -806,7 +837,7 @@ Therefore,
 \end_inset
 
  forms a semigroup with 
-\begin_inset Formula $\bullet_{\sim}$
+\begin_inset Formula $\odot_{\sim}$
 \end_inset
 
 ,
@@ -828,7 +859,7 @@ A subset
 \end_inset
 
  closed under the operation 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
  is a 
@@ -857,7 +888,7 @@ monoid
 \end_inset
 
  the operation 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
  of which (additionally) has
@@ -870,7 +901,7 @@ identity
 \end_inset
 
 element 
-\begin_inset Formula $\exists!\mathds{1}:M\mid\forall a:M\mid\mathds{1}\bullet a=a=a\bullet\mathds{1}$
+\begin_inset Formula $\exists!\mathds{1}:M\mid\forall a:M\mid\mathds{1}\odot a=a=a\odot\mathds{1}$
 \end_inset
 
 .
@@ -892,7 +923,7 @@ Let
  Then
 \begin_inset Formula 
 \[
-\mathds{1}^{\prime}=\mathds{1}^{\prime}\bullet\mathds{1}=\mathds{1}.
+\mathds{1}^{\prime}=\mathds{1}^{\prime}\odot\mathds{1}=\mathds{1}.
 \]
 
 \end_inset
@@ -919,7 +950,7 @@ submonoid
 \end_inset
 
  that is closed under the monoid operation 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
  and 
@@ -933,7 +964,7 @@ submonoid
 \end_inset
 
  is a monoid under the binary operation 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
  inherited from 
@@ -963,12 +994,55 @@ f(\mathds{1}_{\dom f})=\mathds{1}_{\codom f}.
 
 \end_layout
 
-\begin_layout Standard
-The identity can be seen as as nullary operator yielding 
-\begin_inset Formula $\mathds{1}$
+\begin_layout Definition
+The 
+\emph on
+repeated operation
+\emph default
+ of a monoid 
+\begin_inset Formula $M$
+\end_inset
+
+ with operation 
+\begin_inset Formula $\odot$
+\end_inset
+
+ assigns to each tuple 
+\begin_inset Formula $(a_{1},\ldots,a_{n}):M^{n}$
+\end_inset
+
+ the value 
+\begin_inset Formula $\bigodot\nolimits^{n}_{i=1}a_{i}:M$
 \end_inset
 
 .
+ For 
+\begin_inset Formula $n:\mathbb{N}$
+\end_inset
+
+,
+ its values are determined by
+\begin_inset Formula 
+\[
+\bigodot\nolimits^{0}_{i=1}a_{i}=\mathds{1},\qquad\bigodot\nolimits^{n+1}_{i=1}a_{i}=\left(\bigodot\nolimits^{n}_{i=1}a_{i}\right)\odot a_{n+1}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This gives a variadic operator on 
+\begin_inset Formula $M$
+\end_inset
+
+.
+ It uses the entries in increasing index order.
+ Associativity allows any parenthesization,
+ and commutativity,
+ when it holds,
+ allows any ordering.
 \end_layout
 
 \begin_layout Definition
@@ -981,7 +1055,7 @@ group
 \end_inset
 
  the operation 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
  of which (additionally) supports
@@ -994,7 +1068,7 @@ inverse
 \end_inset
 
 elements 
-\begin_inset Formula $\forall a:G\mid\exists!\neg a:G\mid a\bullet\neg a=\mathds{1}=\neg a\bullet a$
+\begin_inset Formula $\forall a:G\mid\exists!\neg a:G\mid a\odot\neg a=\mathds{1}=\neg a\odot a$
 \end_inset
 
 .
@@ -1024,7 +1098,7 @@ status collapsed
  Then,
 \begin_inset Formula 
 \[
-a^{\prime\prime}=a^{\prime\prime}\bullet\mathds{1}=a^{\prime\prime}\bullet(a\bullet a^{\prime})=(a^{\prime\prime}\bullet a)\bullet a^{\prime}=\mathds{1}\bullet a^{\prime}=a^{\prime}.
+a^{\prime\prime}=a^{\prime\prime}\odot\mathds{1}=a^{\prime\prime}\odot(a\odot a^{\prime})=(a^{\prime\prime}\odot a)\odot a^{\prime}=\mathds{1}\odot a^{\prime}=a^{\prime}.
 \]
 
 \end_inset
@@ -1056,6 +1130,29 @@ The inverse is thus a unary operator.
 \end_layout
 
 \begin_layout Standard
+Every group is cancellative.
+ If 
+\begin_inset Formula $a\odot b=a\odot c$
+\end_inset
+
+,
+ multiplication on the left by 
+\begin_inset Formula $\neg a$
+\end_inset
+
+ gives 
+\begin_inset Formula $b=c$
+\end_inset
+
+.
+ Right cancellation follows by multiplying on the right by 
+\begin_inset Formula $\neg a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
 A subgroup of a group 
 \begin_inset Formula $G$
 \end_inset
@@ -1065,7 +1162,7 @@ A subgroup of a group
 \end_inset
 
  that is closed under the group operation 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
  and under the inverse,
@@ -1082,7 +1179,7 @@ A subgroup of a group
 
 ,
  closure under inversion and multiplication gives 
-\begin_inset Formula $\mathds{1}=a\bullet\neg a:H$
+\begin_inset Formula $\mathds{1}=a\odot\neg a:H$
 \end_inset
 
 .
@@ -1100,13 +1197,13 @@ right division
  is the binary operation
 \begin_inset Formula 
 \[
-\ast:G\times G\to G\mid(a,b)\mapsto a/b=a\bullet\neg b.
+\oslash:G\times G\to G\mid(a,b)\mapsto a\oslash b=a\odot\neg b.
 \]
 
 \end_inset
 
 Thus 
-\begin_inset Formula $a\ast b$
+\begin_inset Formula $a\oslash b$
 \end_inset
 
  is the unique solution 
@@ -1114,7 +1211,7 @@ Thus
 \end_inset
 
  of 
-\begin_inset Formula $x\bullet b=a$
+\begin_inset Formula $x\odot b=a$
 \end_inset
 
 .
@@ -1134,7 +1231,7 @@ A nonempty subset
 \end_inset
 
  iff 
-\begin_inset Formula $\forall a,b:H\mid a\ast b:H$
+\begin_inset Formula $\forall a,b:H\mid a\oslash b:H$
 \end_inset
 
 .
@@ -1202,7 +1299,7 @@ An abelian group
 \end_inset
 
  if a group the operation 
-\begin_inset Formula $\bullet$
+\begin_inset Formula $\odot$
 \end_inset
 
  of which (additionally) is
@@ -1211,7 +1308,7 @@ An abelian group
 \begin_deeper
 \begin_layout Description
 commutative 
-\begin_inset Formula $\forall a,b:G\mid a\bullet b=b\bullet a$
+\begin_inset Formula $\forall a,b:G\mid a\odot b=b\odot a$
 \end_inset
 
 .
@@ -1238,9 +1335,9 @@ backgroundcolor "none"
 status open
 
 \begin_layout Plain Layout
-All definitions around a single operation on a set are factually independent from one another,
- and various other combinations lead to other algebraic structures,
- however they are really seen outside the algebraic ladder presented here.
+Associativity and commutativity describe the behavior of a single binary operation.
+ With two binary operations on the same set,
+ laws such as distributivity describe how they interact.
 \end_layout
 
 \end_inset
@@ -1275,7 +1372,7 @@ addition
 \begin_inset Formula $R$
 \end_inset
 
- is an abelian group with identity 0 and negation inversion 
+ is an abelian group with identity 0 and inversion given by negation 
 \begin_inset Formula $-:R\to R$
 \end_inset
 
@@ -1342,6 +1439,11 @@ The additive identity
 \end_inset
 
 .
+ Thus the multiplicative monoid of a ring with 
+\begin_inset Formula $0\ne1$
+\end_inset
+
+ fails cancellation.
 \end_layout
 
 \begin_layout Definition
@@ -1369,44 +1471,28 @@ subtraction
 \end_layout
 
 \begin_layout Standard
-For 
-\begin_inset Formula $n:\mathbb{N}$
-\end_inset
-
- and a tuple 
-\begin_inset Formula $(a_{i})_{i\in\mathbb{N}_{n}}:R^{n}$
+For a tuple 
+\begin_inset Formula $(a_{1},\ldots,a_{n}):R^{n}$
 \end_inset
 
 ,
- its sum and product are writtenYou have
+ write
 \begin_inset Formula 
 \[
-\sum_{i\in\mathbb{N}_{n}}a_{i}\qquad\text{and}\qquad\prod_{i\in\mathbb{N}_{n}}a_{i},
+\sum\nolimits^{n}_{i=1}a_{i}\qquad\text{and}\qquad\prod\nolimits^{n}_{i=1}a_{i}
 \]
 
 \end_inset
 
+for the repeated operations in the additive and multiplicative monoids,
  respectively.
- Multiply the factors in increasing index order.
- Associativity allows any parenthesization.
- Sums are invariant under reordering,
- as are products in a commutative ring.
- The empty sum is 
-\begin_inset Formula $0$
-\end_inset
-
- and the empty product is 
-\begin_inset Formula $1$
-\end_inset
-
-.
 \end_layout
 
 \begin_layout Standard
 The natural powers of an element are the products of its repeated copies:
 \begin_inset Formula 
 \[
-\forall a:R,\ n:\mathbb{N}\mid a^{n}=\prod_{i\in\mathbb{N}_{n}}a.
+\forall a:R,n:\mathbb{N}\mid a^{n}=\prod\nolimits^{n}_{i=1}a.
 \]
 
 \end_inset
@@ -1422,7 +1508,7 @@ natural multiple
  is defined by repeated addition:
 \begin_inset Formula 
 \[
-\mathbb{N}\times R\to R\mid(n,a)\mapsto na=\sum_{i\in\mathbb{N}_{n}}a.
+\mathbb{N}\times R\to R\mid(n,a)\mapsto na=\sum\nolimits^{n}_{i=1}a.
 \]
 
 \end_inset
@@ -1431,12 +1517,12 @@ The first operand is a natural number.
  This operation already makes sense in an additive monoid.
  In a ring,
  distributivity gives 
-\begin_inset Formula $na=(n1_{R})a$
+\begin_inset Formula $na=(n1)a$
 \end_inset
 
 ,
  where 
-\begin_inset Formula $n1_{R}$
+\begin_inset Formula $n1$
 \end_inset
 
  is the natural multiple of the multiplicative identity.
@@ -1456,7 +1542,7 @@ division ring
 \end_inset
 
  where 
-\begin_inset Formula $R^{*}$
+\begin_inset Formula $R^{*}=R\setminus\{0\}$
 \end_inset
 
  with multiplication is a group.
@@ -1535,7 +1621,7 @@ nilpotent
 \end_layout
 
 \begin_layout Description
-idepmpotent 
+idempotent 
 \begin_inset Formula $a^{2}=aa=a,$
 \end_inset
 
