@@ -613,10 +613,6 @@ closure
 \end_layout
 
 \end_deeper
-\begin_layout Minisec
-Morphisms
-\end_layout
-
 \begin_layout Definition
 A 
 \emph on
@@ -891,6 +887,45 @@ subsemigroup
 \end_layout
 
 \begin_layout Definition
+For a non–empty tuple 
+\begin_inset Formula $(a_{1},\ldots,a_{n}):S^{n}$
+\end_inset
+
+,
+ the 
+\begin_inset Formula $n$
+\end_inset
+
+–ary (repeated) operation corresponding to 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ of all its elements is definable —
+ thanks to associativity of 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ —
+ as
+\begin_inset Formula 
+\[
+O_{n}=\bigodot\nolimits^{n}_{i=1}a_{i},
+\]
+
+\end_inset
+
+and is defined as
+\begin_inset Formula 
+\[
+\forall i:\mathbb{N}_{n}\mid O_{i}=O_{i-1}\bullet a_{i}\wedge O_{1}=a_{1}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Definition
 A 
 \emph on
 monoid
@@ -900,7 +935,7 @@ monoid
 \end_inset
 
  the operation 
-\begin_inset Formula $\bullet_{M}$
+\begin_inset Formula $\bullet$
 \end_inset
 
  of which (additionally) has
@@ -1006,6 +1041,30 @@ f(\mathds{1}_{\dom f})=\mathds{1}_{\codom f}.
 
 \end_layout
 
+\begin_layout Standard
+The identity can be seen as as nullary operator yielding 
+\begin_inset Formula $\mathds{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Definition
+For a monoid the repeated operation of 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ is definable on an empty tuple 
+\begin_inset Formula $():M^{0}$
+\end_inset
+
+ as 
+\begin_inset Formula $O_{0}=\mathds{1}$
+\end_inset
+
+.
+\end_layout
+
 \begin_layout Definition
 A 
 \emph on
@@ -1087,7 +1146,7 @@ Note that
 
 \end_inset
 
-
+The inverse is thus a unary operator.
 \end_layout
 
 \begin_layout Standard
@@ -1137,6 +1196,38 @@ Note that
 .
 \end_layout
 
+\begin_layout Definition
+For a group 
+\begin_inset Formula $G$
+\end_inset
+
+ with operation 
+\begin_inset Formula $\bullet$
+\end_inset
+
+,
+ its inverse (binary) operation is defined as:
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Not to be confused wih function composition.
+ Operatoins will become concrete later on.
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\circ:G\times G\to G\mid a,b\mapsto a\circ b=a\bullet\neg b
+\]
+
+\end_inset
+
+
+\end_layout
+
 \begin_layout Standard
 A nonempty subset 
 \begin_inset Formula $H$
@@ -1151,10 +1242,27 @@ A nonempty subset
 \end_inset
 
  iff 
-\begin_inset Formula $\forall a,b:H\mid a\bullet\neg b:H$
+\begin_inset Formula $H$
 \end_inset
 
-.
+ is closed under the inverse operation 
+\begin_inset Formula $\circ$
+\end_inset
+
+ of 
+\begin_inset Formula $\bullet$
+\end_inset
+
+,
+ or 
+\begin_inset Formula 
+\[
+\forall a,b:H\mid a\circ b:H.
+\]
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Definition
@@ -1239,7 +1347,7 @@ An abelian group
 
 \begin_deeper
 \begin_layout Description
-commutiative 
+commutative 
 \begin_inset Formula $\forall a,b:G\mid a\bullet b=b\bullet a$
 \end_inset
 
@@ -1271,6 +1379,1888 @@ All definitions around a single operation on a set are factually independent fro
  and various other combinations lead to other algebraic structures,
  however they are really seen outside the algebraic ladder presented here.
 \end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Minisec
+\begin_inset Float table
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="17" columns="8">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+set
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+operation
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+closure
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+associative
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+identity
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+inverse
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+commutative
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+it is a(n)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="3" alignment="left" valignment="middle" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{N}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc+\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{N}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $0$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+abelian monoid
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="4" alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc\cdot\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{N}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+abelian monoid
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="3" alignment="left" valignment="middle" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{N}^{*}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc+\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{N}^{*}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+abelian semigroup
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="4" alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc\cdot\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{N}^{*}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+abelian monoid
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="3" alignment="left" valignment="middle" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Z}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc+\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Z}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $-\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+abelian group
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="4" alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc\cdot\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Z}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+abelian monoid
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="3" alignment="left" valignment="middle" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Q}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc+\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Q}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $-\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+abelian group
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="4" alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc\cdot\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Q}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc^{-1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+yes
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+abelian group
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="3" alignment="left" valignment="middle" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{N}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc-\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Z}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="4" alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc/\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Q}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="3" alignment="left" valignment="middle" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{N}^{*}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc-\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Z}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="4" alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc/\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Q}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="3" alignment="left" valignment="middle" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Z}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc-\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Z}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+no
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+no
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+magma
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="4" alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc/\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Q}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="3" alignment="left" valignment="middle" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Q}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc-\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Q}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+no
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+no
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+magma
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell multirow="4" alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bigcirc/\bigcirc$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbb{Q}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+no
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+no
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+magma
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Examples of sets with a single binary operation
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Sets with two operations
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+ring
+\emph default
+ is a set 
+\begin_inset Formula $R$
+\end_inset
+
+ equipped with two binary operations
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+addition 
+\begin_inset Formula $+:R\times R\to R$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+multiplication 
+\begin_inset Formula $\cdot:R\times R\to R$
+\end_inset
+
+
+\end_layout
+
+\end_deeper
+\begin_layout Definition
+Additionally,
+ 
+\begin_inset Formula $R$
+\end_inset
+
+ with 
+\begin_inset Formula $+$
+\end_inset
+
+ is an 
+\emph on
+abelian group
+\emph default
+:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+associative 
+\begin_inset Formula $\forall a,b,c:R\mid(a+b)+c=a+b+c=a+(b+c)$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Description
+identity
+\begin_inset space ~
+\end_inset
+
+element 
+\begin_inset Formula $\exists!0:R\mid\forall a:M\mid0+a=a=a+0$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Description
+inverse
+\begin_inset space ~
+\end_inset
+
+elements 
+\begin_inset Formula $\forall a:R\mid\exists!\mathord{-}a:R\mid a+-a=0=-a+a$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Description
+commutative 
+\begin_inset Formula $\forall a,b:R\mid a+b=b+a$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Definition
+\begin_inset Formula $R$
+\end_inset
+
+ with 
+\begin_inset Formula $\cdot$
+\end_inset
+
+ is a monoid:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+associative 
+\begin_inset Formula $\forall a,b,c:R\mid(ab)c=abc=a(bc)$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Description
+identity
+\begin_inset space ~
+\end_inset
+
+element 
+\begin_inset Formula $\exists!1:R\mid\forall a:R\mid1a=a=a1$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Definition
+Finally,
+ 
+\begin_inset Formula $\cdot$
+\end_inset
+
+ with repsect to 
+\begin_inset Formula $+$
+\end_inset
+
+ is:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+distributive 
+\begin_inset Formula $\forall a,b,c:R\mid$
+\end_inset
+
+
+\begin_inset Formula 
+\begin{gather*}
+a(b+c)=ab+ac\\
+(a+b)c=ac+bc
+\end{gather*}
+
+\end_inset
+
+
+\end_layout
+
+\end_deeper
+\begin_layout Definition
+\begin_inset Formula $R$
+\end_inset
+
+ is a 
+\emph on
+division
+\emph default
+ ring iff it additionally has (multiplicative):
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+inverse
+\begin_inset space ~
+\end_inset
+
+elements 
+\begin_inset Formula $\forall a:R\mid\exists!a^{-1}:R\mid aa^{-1}=1=a^{-1}a$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Definition
+\begin_inset Formula $R$
+\end_inset
+
+ is a 
+\emph on
+commutative
+\emph default
+ ring iff additionally its multiplication is:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+commutative 
+\begin_inset Formula $\forall a,b:R\mid ab=ba$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+A consequence of distributivity is that the additive identity 0 is destructive,
+ 
+\begin_inset Formula $\forall a:R\mid a0=0a=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The opposite operation of addition on a ring 
+\begin_inset Formula $R$
+\end_inset
+
+ is defined as
+\begin_inset Formula 
+\[
+-:R\times R\to R\mid a,b\mapsto a-b=a+-b.
+\]
+
+\end_inset
+
+The 
+\begin_inset Formula $n$
+\end_inset
+
+–ary addition of a tuple 
+\begin_inset Formula $(a_{1},\ldots,a_{n})\in R^{n}$
+\end_inset
+
+ is named a 
+\emph on
+sum
+\emph default
+ and is written as
+\begin_inset Formula 
+\[
+S_{n}=\sum\nolimits^{n}_{i=1}a_{i}.
+\]
+
+\end_inset
+
+Because 
+\begin_inset Formula $+$
+\end_inset
+
+ is commutative,
+ the order of summation does not matter.
+ As a special case one can define (left) mutliplication with a natural as repeated addition
+\begin_inset Formula 
+\[
+\cdot:\mathbb{N}\times R\mapsto R\mid n,a=na=\sum\nolimits^{n}_{i=1}a,
+\]
+
+\end_inset
+
+with 
+\begin_inset Formula $0a=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Shaded
+position "t"
+hor_pos "c"
+has_inner_box 0
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width ""
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "default"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+It is interesting to note that this function does not fit into the scope of operator and using multiplication is overloading notation,
+ and not customary in ring bibliography.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For a division ring 
+\begin_inset Formula $R$
+\end_inset
+
+,
+ the inverse operation of multiplication is
+\begin_inset Formula 
+\[
+/:R\times R\to R\mid a,b\mapsto a/b=ab^{-1}.
+\]
+
+\end_inset
+
+The 
+\begin_inset Formula $n$
+\end_inset
+
+–ary multiplication of a tuple 
+\begin_inset Formula $(a_{1},\ldots,a_{n})\in R^{n}$
+\end_inset
+
+ is named a 
+\emph on
+product
+\emph default
+ and is written as
+\begin_inset Formula 
+\[
+P_{n}=\prod\nolimits^{n}_{i=1}a_{i}.
+\]
+
+\end_inset
+
+The order does not matter if 
+\begin_inset Formula $R$
+\end_inset
+
+ is a commutative ring.
+ As a special case,
+ 
+\begin_inset Formula $\forall n\in\mathbb{N}$
+\end_inset
+
+ one can define natural integer powers of an element 
+\begin_inset Formula $a:R$
+\end_inset
+
+ as
+\begin_inset Formula 
+\[
+\forall m\in\mathbb{N}_{n}\mid a^{m}=\prod\nolimits^{n}_{i=1}a,
+\]
+
+\end_inset
+
+with 
+\begin_inset Formula $a^{0}=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+A subring of a ring 
+\begin_inset Formula $R$
+\end_inset
+
+ is a subset 
+\begin_inset Formula $S\subseteq R$
+\end_inset
+
+ that is closed under binary operations 
+\begin_inset Formula $-$
+\end_inset
+
+ and 
+\begin_inset Formula $\cdot$
+\end_inset
+
+ and 
+\begin_inset Formula $1:S$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+An element 
+\begin_inset Formula $a$
+\end_inset
+
+ of a ring 
+\begin_inset Formula $R$
+\end_inset
+
+ is a:
+\end_layout
+
+\begin_layout Description
+nilpotent 
+\begin_inset Formula $\exists n\in\mathbb{N}^{*}\mid a^{n}=0$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Description
+idepmpotent 
+\begin_inset Formula $a^{2}=aa=a,$
+\end_inset
+
+ which implies 
+\begin_inset Formula $\forall n\in\mathbb{N}^{*}\mid a^{n}=a$
+\end_inset
+
+ and as such only 0 can be both nilpotent and idempotent.
+\end_layout
+
+\begin_layout Definition
+A homomorphism from a ring 
+\begin_inset Formula $R$
+\end_inset
+
+ to a ring 
+\begin_inset Formula $S$
+\end_inset
+
+ is a function 
+\begin_inset Formula $f:R\to S$
+\end_inset
+
+ that preserves ring operations,
+ or be both a group homomorphism over 
+\begin_inset Formula $+$
+\end_inset
+
+ and a monoid homomorphism over 
+\begin_inset Formula $\cdot$
+\end_inset
+
+,
+\begin_inset Formula 
+\[
+\forall a,b\in\dom f:f(a+_{\dom f}b)=f(a)+_{\codom f}f(b)\wedge f(ab)=f(a)f(b)\wedge f(1_{\dom f})=1_{\codom f}.
+\]
 
 \end_inset
 

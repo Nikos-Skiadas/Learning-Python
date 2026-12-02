@@ -3233,11 +3233,38 @@ __ne__
 \end_layout
 
 \begin_layout Standard
-\begin_inset CommandInset include
-LatexCommand inputminted
-filename "../../../src/addons/typing/relation/__init__.py"
-lstparams "language=Python,rangestartstringline={class Equivalence}"
-literal "false"
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+class Equivalence(abc.ABC):
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+	def __eq__(self,
+ other:
+ Equivalence,
+ /) -> bool:
+ return not self != other
+\end_layout
+
+\begin_layout Plain Layout
+	def __ne__(self,
+ other:
+ Equivalence,
+ /) -> bool:
+ return not self == other
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
 
 \end_inset
 
@@ -3540,11 +3567,67 @@ __ne__
 \end_layout
 
 \begin_layout Standard
-\begin_inset CommandInset include
-LatexCommand inputminted
-filename "../../../src/addons/typing/relation/order.py"
-lstparams "language=Python,rangestartstringline={class Partial},rangestopbeforestringline={class Total}"
-literal "false"
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+class Partial(Equivalence,
+ abc.ABC):
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+	def __le__(self,
+ other:
+ Partial,
+ /) -> bool:
+ return other >= self
+\end_layout
+
+\begin_layout Plain Layout
+	def __ge__(self,
+ other:
+ Partial,
+ /) -> bool:
+ return other <= self
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+	def __eq__(self,
+ other:
+ Partial,
+ /) -> bool:
+ return self <= other and self >= other
+\end_layout
+
+\begin_layout Plain Layout
+	def __lt__(self,
+ other:
+ Partial,
+ /) -> bool:
+ return self <= other and self != other
+\end_layout
+
+\begin_layout Plain Layout
+	def __gt__(self,
+ other:
+ Partial,
+ /) -> bool:
+ return self >= other and self != other
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
 
 \end_inset
 
@@ -3689,11 +3772,39 @@ python
 \end_layout
 
 \begin_layout Standard
-\begin_inset CommandInset include
-LatexCommand inputminted
-filename "../../../src/addons/typing/relation/order.py"
-lstparams "language=Python,rangestartstringline={class Total}"
-literal "false"
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+class Total(Partial,
+ abc.ABC):
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+	def __lt__(self,
+ other:
+ Total,
+ /) -> bool:
+ return not self >= other
+\end_layout
+
+\begin_layout Plain Layout
+	def __gt__(self,
+ other:
+ Total,
+ /) -> bool:
+ return not self <= other
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
 
 \end_inset
 
