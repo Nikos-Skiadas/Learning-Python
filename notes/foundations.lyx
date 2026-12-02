@@ -1,0 +1,3984 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrartcl
+\begin_preamble
+\input{preamble.tex}
+\end_preamble
+\use_default_options true
+\master main.lyx
+\begin_modules
+fix-cm
+fixme
+theorems-ams-bytype
+theorems-sec-bytype
+eqs-within-sections
+\end_modules
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "ADOBESourceCodePro" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf5
+\output_sync 1
+\bibtex_command biber
+\index_command default
+\float_placement H
+\float_alignment center
+\paperfontsize 9
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine biblatex
+\cite_engine_type authoryear
+\biblio_style plain
+\biblio_options maxbibnames=99
+\biblatex_bibstyle numeric
+\biblatex_citestyle numeric
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\crossref_package refstyle
+\use_formatted_ref 0
+\use_minted 1
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor black
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #006600
+\end_index
+\leftmargin 0.75in
+\topmargin 1in
+\rightmargin 0.75in
+\bottommargin 1in
+\headheight 0.5in
+\headsep 0.5in
+\footskip 0.5in
+\columnsep 0.25in
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation skip
+\defskip halfline
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 1
+\papercolumns 1
+\papersides 1
+\paperpagestyle headings
+\tablestyle No_Borders
+\listings_params "style=colorful,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4,stripnl=true,linenos=true,numbersep=10pt"
+\bullet 1 0 9 -1
+\bullet 3 0 7 -1
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\dom}{\operatorname{dom}}
+{\mathrm{dom}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\codom}{\operatorname{codom}}
+{\mathrm{codom}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\id}{\operatorname{id}}
+{\mathrm{id}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Foundations
+\end_layout
+
+\begin_layout Subsection
+Sets
+\end_layout
+
+\begin_layout Subsubsection
+Basic notions
+\end_layout
+
+\begin_layout Standard
+In mathematics,
+ a set is a collection of different things,
+ called elements or members of the set.
+ A set may also be called a 
+\emph on
+collection
+\emph default
+ or 
+\emph on
+family
+\emph default
+,
+ especially when its elements are themselves sets;
+ this may avoid confusion between the set and its members.
+ A set may be specified either by listing its elements or by giving a property that characterizes its elements,
+ such as for the set of the prime numbers or the set of all students in a given class.
+\end_layout
+
+\begin_layout Definition
+If 
+\begin_inset Formula $x$
+\end_inset
+
+ is an element of a set 
+\begin_inset Formula $A$
+\end_inset
+
+,
+ one says that 
+\begin_inset Formula $x$
+\end_inset
+
+ belongs to 
+\begin_inset Formula $A$
+\end_inset
+
+ or 
+\emph on
+is in
+\emph default
+ 
+\begin_inset Formula $A$
+\end_inset
+
+,
+ and one writes 
+\begin_inset Formula $x:A$
+\end_inset
+
+.
+ The statement 
+\emph on
+
+\begin_inset Formula $x$
+\end_inset
+
+ is not in 
+\begin_inset Formula $A$
+\end_inset
+
+
+\emph default
+ is written as 
+\begin_inset Formula $\neg x:A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The 
+\emph on
+axiom of extensionality
+\emph default
+ states that two sets are equal if and only if they have the same elements,
+ or
+\begin_inset Formula 
+\[
+A=B\Longleftrightarrow\forall x\mid x:A\Longleftrightarrow x:B.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Definition
+There exists a set with no elements,
+ and extensionality implies that there is only one such set.
+ It is called the 
+\emph on
+empty set
+\emph default
+ (or null set) and is denoted 
+\begin_inset Formula $\varnothing$
+\end_inset
+
+ or {}.
+\end_layout
+
+\begin_layout Definition
+A singleton is a set with exactly one element.
+ If 
+\begin_inset Formula $x$
+\end_inset
+
+ is this element,
+ the singleton is denoted 
+\begin_inset Formula $\{x\}$
+\end_inset
+
+.
+ The sets 
+\begin_inset Formula $\{\varnothing\}$
+\end_inset
+
+ and 
+\begin_inset Formula $\varnothing$
+\end_inset
+
+ are different,
+ because the former has one element (namely 
+\begin_inset Formula $\varnothing$
+\end_inset
+
+) and the latter has no elements at all.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Here and below,
+ classes are viewed through their instances;
+ this correspondence does not represent every set by a class.
+\end_layout
+
+\begin_layout Standard
+The statement 
+\begin_inset Formula $x:A$
+\end_inset
+
+ is tested in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ by 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+isinstance(x,
+ A)
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+A singleton type in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ has exactly one instance.
+ For example,
+ 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+None
+\end_layout
+
+\end_inset
+
+ is the sole instance of 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+types.NoneType
+\end_layout
+
+\end_inset
+
+.
+ In annotations,
+ 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+None
+\end_layout
+
+\end_inset
+
+ denotes this singleton type.
+ The empty type is instead 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+typing.Never
+\end_layout
+
+\end_inset
+
+,
+ a static typing construct with no values,
+ not a runtime class.
+\end_layout
+
+\begin_layout Subsubsection
+Specifying a set
+\end_layout
+
+\begin_layout Standard
+Extensionality implies that to specify a set,
+ it suffices either to list its elements or to provide a property that characterizes the latter among the elements of a possibly larger set.
+\end_layout
+
+\begin_layout Minisec
+Roster notation
+\end_layout
+
+\begin_layout Definition
+
+\emph on
+Roster
+\emph default
+ or 
+\emph on
+enumeration notation
+\emph default
+ specifies a set by listing its elements between braces,
+ separated by commas.
+\end_layout
+
+\begin_layout Example
+The notations 
+\begin_inset Formula $\{\}$
+\end_inset
+
+ for the empty set and 
+\begin_inset Formula $\{x\}$
+\end_inset
+
+ for a singleton are examples of roster notation.
+\end_layout
+
+\begin_layout Standard
+When specifying a set,
+ all that matters is whether each potential element is in the set or not,
+ so a set does not change if elements are repeated or arranged in a different order.
+\end_layout
+
+\begin_layout Standard
+When there is a clear pattern for generating all set elements,
+ one can use an ellipsis to abbreviate the notation.
+\end_layout
+
+\begin_layout Minisec
+Set–builder notation
+\end_layout
+
+\begin_layout Definition
+Set–builder notation specifies the subset of an ambient set 
+\begin_inset Formula $U$
+\end_inset
+
+ consisting of all elements that satisfy some logical formula.
+ More precisely,
+ if 
+\begin_inset Formula $\varpi(x)$
+\end_inset
+
+ is a logical formula depending on a variable 
+\begin_inset Formula $x$
+\end_inset
+
+,
+ which evaluates to 
+\begin_inset Formula $\top$
+\end_inset
+
+ or 
+\begin_inset Formula $\bot$
+\end_inset
+
+ depending on the value of 
+\begin_inset Formula $x$
+\end_inset
+
+,
+ then
+\begin_inset Formula 
+\[
+\{x:U\mid\varpi(x)\}
+\]
+
+\end_inset
+
+denotes the set of all 
+\begin_inset Formula $x$
+\end_inset
+
+ for which 
+\begin_inset Formula $\varpi(x)$
+\end_inset
+
+ is 
+\begin_inset Formula $\top$
+\end_inset
+
+.
+ In this notation,
+ 
+\begin_inset Formula $\mid$
+\end_inset
+
+ is read as 
+\emph on
+such that
+\emph default
+.
+ The ambient set may be omitted when it is understood.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A set 
+\begin_inset Formula $A$
+\end_inset
+
+ as a 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+type
+\end_layout
+
+\end_inset
+
+ in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ is specified by a 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+class
+\end_layout
+
+\end_inset
+
+ statement:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+class A:
+ ...
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The body of a 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+class
+\end_layout
+
+\end_inset
+
+ defines the implementation;
+ construction may validate which values are admitted.
+\end_layout
+
+\begin_layout Subsection
+Set relations and operations
+\end_layout
+
+\begin_layout Standard
+There are two types of things one can do with sets:
+\end_layout
+
+\begin_layout Itemize
+One can compare sets and see their relationship.
+ These are called 
+\emph on
+set relations
+\emph default
+.
+ Equality is the first such relation encountered this far.
+\end_layout
+
+\begin_layout Itemize
+One can produce new sets from other sets.
+ These are called 
+\emph on
+set operations
+\emph default
+.
+\end_layout
+
+\begin_layout Subsubsection
+Subsets
+\end_layout
+
+\begin_layout Standard
+As seen before,
+ sets 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+ are equal iff they have the same elements,
+ denoted as 
+\begin_inset Formula $A=B$
+\end_inset
+
+.
+ Equality is reflexive;
+ for every set 
+\begin_inset Formula $B$
+\end_inset
+
+,
+ 
+\begin_inset Formula $B=B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+subset
+\emph default
+ of a set 
+\begin_inset Formula $B$
+\end_inset
+
+ is a set 
+\begin_inset Formula $A$
+\end_inset
+
+ such that every element of 
+\begin_inset Formula $A$
+\end_inset
+
+ is also an element of 
+\begin_inset Formula $B$
+\end_inset
+
+,
+ or
+\begin_inset Formula 
+\[
+A\subseteq B\Longleftrightarrow\forall x\mid x:A\Longrightarrow x:B.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The relationship between sets established by 
+\begin_inset Formula $\subseteq$
+\end_inset
+
+ is called inclusion or containment.
+ Containment is reflexive too;
+ every set 
+\begin_inset Formula $B$
+\end_inset
+
+ is a subset of itself,
+ namely 
+\begin_inset Formula $B\subseteq B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Definition
+A set 
+\begin_inset Formula $A$
+\end_inset
+
+ is a 
+\emph on
+proper subset
+\emph default
+ of a set 
+\begin_inset Formula $B$
+\end_inset
+
+ if 
+\begin_inset Formula $A\subseteq B$
+\end_inset
+
+ and 
+\begin_inset Formula $A\neq B$
+\end_inset
+
+;
+ to denote this one writes 
+\begin_inset Formula $A\subset B$
+\end_inset
+
+,
+ therefore
+\begin_inset Formula 
+\[
+A\subset B\Longleftrightarrow A\subseteq B\wedge A\neq B.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Minisec
+Properties of containment
+\end_layout
+
+\begin_layout Standard
+Containment is antisymmetric;
+\begin_inset Formula 
+\[
+\forall A,B\mid A=B\Longleftrightarrow A\subseteq B\wedge A\supseteq B.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The empty set is a subset of every set:
+ 
+\begin_inset Formula $\forall A$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varnothing\subseteq A$
+\end_inset
+
+.
+ In particular,
+ 
+\begin_inset Formula $\forall A\neq\varnothing$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varnothing\subset A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Containment is also transitive;
+\begin_inset Formula 
+\[
+\forall A,B,C\mid A\subseteq B\wedge B\subseteq C\Longrightarrow A\subseteq C.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Nominal containment,
+ corresponding to 
+\begin_inset Formula $A\subseteq B$
+\end_inset
+
+,
+ is expressed in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ by 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+issubclass(A,
+ B)
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+This need not capture arbitrary inclusion of instance sets.
+ The empty type 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+typing.Never
+\end_layout
+
+\end_inset
+
+ is not a runtime class and cannot be passed to 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+issubclass
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsubsection
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Internal-operations"
+
+\end_inset
+
+Internal operations
+\end_layout
+
+\begin_layout Standard
+There are several standard operations that produce new sets from given sets,
+ analogously to how addition and multiplication produce new numbers from given numbers.
+ The operations that are considered in this section are those such that all elements of the produced sets belong to a previously defined set.
+\end_layout
+
+\begin_layout Minisec
+Intersection
+\end_layout
+
+\begin_layout Definition
+The 
+\emph on
+intersection
+\emph default
+ of sets 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+ is set denoted 
+\begin_inset Formula $A\cap B$
+\end_inset
+
+ whose elements are those elements that belong to both 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+.
+ That is,
+\begin_inset Formula 
+\[
+A\cap B=\{x\mid x:A\wedge x:B\}.
+\]
+
+\end_inset
+
+Thus 
+\begin_inset Formula $A\cap B\subseteq A$
+\end_inset
+
+ and 
+\begin_inset Formula $A\cap B\subseteq B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Intersection is associative and commutative;
+ this means that for proceeding a sequence of intersections,
+ one may proceed in any order,
+ without the need of parentheses for specifying the order of operations.
+\end_layout
+
+\begin_layout Definition
+If 
+\begin_inset Formula $\mathcal{S}$
+\end_inset
+
+ is a nonempty set of sets,
+ its intersection,
+ denoted
+\begin_inset Formula 
+\[
+\bigcap\nolimits\mathcal{S}=\bigcap\nolimits_{A:\mathcal{S}}A=\{x\mid\forall A:\mathcal{S}\mid x:A\},
+\]
+
+\end_inset
+
+is the set whose elements are those elements that belong to all sets in 
+\begin_inset Formula $\mathcal{S}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Minisec
+Union
+\end_layout
+
+\begin_layout Definition
+The 
+\emph on
+union
+\emph default
+ of sets 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+ is a set denoted 
+\begin_inset Formula $A\cup B$
+\end_inset
+
+ whose elements are those elements that belong to 
+\begin_inset Formula $A$
+\end_inset
+
+ or 
+\begin_inset Formula $B$
+\end_inset
+
+ (or both).
+ That is,
+\begin_inset Formula 
+\[
+A\cup B=\{x\mid x:A\vee x:B\}.
+\]
+
+\end_inset
+
+Thus 
+\begin_inset Formula $A\subseteq A\cup B$
+\end_inset
+
+ and 
+\begin_inset Formula $B\subseteq A\cup B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Union is associative and commutative.
+\end_layout
+
+\begin_layout Definition
+If 
+\begin_inset Formula $\mathcal{S}$
+\end_inset
+
+ is a set of sets,
+ its union,
+ denoted
+\begin_inset Formula 
+\[
+\bigcup\mathcal{S}=\bigcup\nolimits_{A\mathrel{:}\mathcal{S}}A=\{x\mid\exists A:\mathcal{S}\mid x:A\},
+\]
+
+\end_inset
+
+is the set whose elements are those elements that belong to at least one set in 
+\begin_inset Formula $\mathcal{S}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Minisec
+Set difference
+\end_layout
+
+\begin_layout Definition
+The 
+\emph on
+set difference
+\emph default
+ of set 
+\begin_inset Formula $B$
+\end_inset
+
+ from 
+\begin_inset Formula $A$
+\end_inset
+
+,
+ is a set,
+ denoted 
+\begin_inset Formula $A\setminus B$
+\end_inset
+
+,
+ whose elements are those elements that belong to 
+\begin_inset Formula $A$
+\end_inset
+
+,
+ but not to 
+\begin_inset Formula $B$
+\end_inset
+
+.
+ That is,
+\begin_inset Formula 
+\[
+A\setminus B=\{x\mid x:A\wedge\neg x:B\}.
+\]
+
+\end_inset
+
+Note that 
+\begin_inset Formula $A\setminus B=A\setminus(A\cap B)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+When 
+\begin_inset Formula $B\subseteq A$
+\end_inset
+
+ the difference 
+\begin_inset Formula $A\setminus B$
+\end_inset
+
+ is also called the 
+\emph on
+relative complement
+\emph default
+ of 
+\begin_inset Formula $B$
+\end_inset
+
+ in 
+\begin_inset Formula $A$
+\end_inset
+
+.
+ When all sets that are considered are subsets of a fixed 
+\emph on
+universal set
+\emph default
+ 
+\begin_inset Formula $U$
+\end_inset
+
+,
+ the complement 
+\begin_inset Formula $B^{\complement}$
+\end_inset
+
+ is the absolute complement of 
+\begin_inset Formula $B$
+\end_inset
+
+:
+\begin_inset Formula 
+\[
+B^{\complement}=U\setminus B=\{x:U\mid\neg x:B\}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $A,B\subseteq U$
+\end_inset
+
+,
+\begin_inset Formula 
+\[
+A\setminus B=A\cap B^{\complement}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Definition
+The 
+\emph on
+symmetric difference
+\emph default
+ of sets 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+,
+ denoted 
+\begin_inset Formula $A\bigtriangleup B$
+\end_inset
+
+,
+ is the set of those elements that belong to 
+\begin_inset Formula $A$
+\end_inset
+
+ or 
+\begin_inset Formula $B$
+\end_inset
+
+ but not in both:
+\begin_inset Formula 
+\[
+A\bigtriangleup B=(A\setminus B)\cup(B\setminus A)=(A\cup B)\setminus(A\cap B).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A set union 
+\begin_inset Formula $A\cup B$
+\end_inset
+
+ at a 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+type
+\end_layout
+
+\end_inset
+
+ in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ is expressible by 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+A | B
+\end_layout
+
+\end_inset
+
+ and inclusion resolves to 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+isinstance(x,
+ A | B)
+\end_layout
+
+\end_inset
+
+ if and only if 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+isinstance(x,
+ A) or isinstance(x,
+ B)
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Taking the working universe in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ to be all instances of 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+object
+\end_layout
+
+\end_inset
+
+,
+ the negation test for 
+\begin_inset Formula $\neg x:A\Longleftrightarrow x:\neg A$
+\end_inset
+
+ always resolves to 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+not isinstance(x,
+ A)
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+A set intersection 
+\begin_inset Formula $A\cap B$
+\end_inset
+
+ is not
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+\begin_inset CommandInset href
+LatexCommand href
+name "PEP 800 – Disjoint bases in the type system"
+target "https://peps.python.org/pep-0800/"
+literal "false"
+
+\end_inset
+
+ discusses the background in its section on 
+\begin_inset CommandInset href
+LatexCommand href
+name "intersection types"
+target "https://peps.python.org/pep-0800/#intersection-types"
+literal "false"
+
+\end_inset
+
+,
+ without introducing explicit intersection syntax.
+\end_layout
+
+\end_inset
+
+ directly expressible in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ as 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+A & B
+\end_layout
+
+\end_inset
+
+,
+ but multiple inheritance can define a 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+type
+\end_layout
+
+\end_inset
+
+ whose instances belong to both parents:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+class C(A,
+ B):
+ ...
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This gives a one–way inclusion,
+ not necessarily the whole intersection if 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+isinstance(x,
+ C)
+\end_layout
+
+\end_inset
+
+ then 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+isinstance(x,
+ A) and isinstance(x,
+ B)
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Functions
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+function
+\emph default
+ 
+\begin_inset Formula $f$
+\end_inset
+
+ from a set 
+\begin_inset Formula $A$
+\end_inset
+
+ to a set 
+\begin_inset Formula $B$
+\end_inset
+
+ is a rule that assigns to each element of 
+\begin_inset Formula $A$
+\end_inset
+
+ a unique element of 
+\begin_inset Formula $B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The notation 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ denotes a function 
+\begin_inset Formula $f$
+\end_inset
+
+ from 
+\begin_inset Formula $A$
+\end_inset
+
+ to 
+\begin_inset Formula $B$
+\end_inset
+
+.
+ The result of applying 
+\begin_inset Formula $f$
+\end_inset
+
+ to an element 
+\begin_inset Formula $x:A$
+\end_inset
+
+ is denoted 
+\begin_inset Formula $f(x)$
+\end_inset
+
+;
+ it is called the 
+\emph on
+value
+\emph default
+ of 
+\begin_inset Formula $f$
+\end_inset
+
+ at 
+\begin_inset Formula $x$
+\end_inset
+
+,
+ or the 
+\emph on
+image
+\emph default
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ under 
+\begin_inset Formula $f$
+\end_inset
+
+.
+ The set 
+\begin_inset Formula $\dom f=A$
+\end_inset
+
+ is called the 
+\emph on
+domain
+\emph default
+ of 
+\begin_inset Formula $f$
+\end_inset
+
+,
+ and 
+\begin_inset Formula $\codom f=B$
+\end_inset
+
+ is called the 
+\emph on
+codomain
+\emph default
+ of 
+\begin_inset Formula $f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For a subset 
+\begin_inset Formula $X\subseteq\dom f$
+\end_inset
+
+,
+ the set 
+\begin_inset Formula $f(X)$
+\end_inset
+
+ called the image set of 
+\begin_inset Formula $X$
+\end_inset
+
+ through 
+\begin_inset Formula $f$
+\end_inset
+
+,
+ is the subset of the codomain every element of which is a mapped element from 
+\begin_inset Formula $X$
+\end_inset
+
+:
+\begin_inset Formula 
+\[
+f(X)=\{f(x)\mid x:X\}\subseteq\codom f
+\]
+
+\end_inset
+
+It follows that 
+\begin_inset Formula $f(\dom f)\subseteq\codom f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Special types of a function 
+\begin_inset Formula $f$
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Description
+injective 
+\begin_inset Formula $\forall x,y:\dom f\mid f(x)=f(y)\Longrightarrow x=y,$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+surjective 
+\begin_inset Formula $f(\dom f)=\codom f,$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+bijective is both injective and surjective.
+\end_layout
+
+\begin_layout Definition
+Given functions 
+\begin_inset Formula $f$
+\end_inset
+
+ and 
+\begin_inset Formula $g$
+\end_inset
+
+ with 
+\begin_inset Formula $\dom g=\codom f$
+\end_inset
+
+,
+ their 
+\emph on
+composition
+\emph default
+ is
+\begin_inset Formula 
+\[
+g\circ f:\dom f\to\codom g\mid x\mapsto g(f(x)).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Definition
+The 
+\emph on
+identity map
+\emph default
+ on a set 
+\begin_inset Formula $A$
+\end_inset
+
+ is 
+\begin_inset Formula $\id_{A}:A\to A\mid x\mapsto x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Definition
+An injective function 
+\begin_inset Formula $f$
+\end_inset
+
+ has an 
+\emph on
+inverse
+\emph default
+ on its image,
+\begin_inset Formula 
+\[
+f^{-1}:f(\dom f)\to\dom f\mid f(x)\mapsto x.
+\]
+
+\end_inset
+
+If 
+\begin_inset Formula $f$
+\end_inset
+
+ is bijective,
+ 
+\begin_inset Formula $\dom f^{-1}=\codom f$
+\end_inset
+
+,
+ in which case 
+\begin_inset Formula $f^{-1}\circ f=\id_{\dom f}$
+\end_inset
+
+ and 
+\begin_inset Formula $f\circ f^{-1}=\id_{\codom f}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Minisec
+Indexed family
+\end_layout
+
+\begin_layout Standard
+Intuitively,
+ an indexed family is a collection whose elements are labelled with the elements of an arbitrary (index) set 
+\begin_inset Formula $I$
+\end_inset
+
+.
+ These labels allow the same element to occur several times in the family.
+\end_layout
+
+\begin_layout Definition
+An indexed family is a function that has an index set 
+\begin_inset Formula $I$
+\end_inset
+
+ as its domain.
+ Generally,
+ the usual functional notation is not used for indexed families.
+ Instead,
+ the element 
+\begin_inset Formula $i$
+\end_inset
+
+ of the index set 
+\begin_inset Formula $I$
+\end_inset
+
+ is written as a subscript of the same name of the family.
+ Special cases include:
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+\begin_inset Formula $I=\mathbb{B}=\{\bot,\top\}$
+\end_inset
+
+ defines an ordered pair,
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $I=\mathbb{N}_{n}=\{0,...,n-1\}$
+\end_inset
+
+ (
+\begin_inset Formula $\forall n:\mathbb{N}$
+\end_inset
+
+) defines an 
+\begin_inset Formula $n$
+\end_inset
+
+–tuple,
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $I=\mathbb{N}$
+\end_inset
+
+ defines a sequence.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+Family of sets operations become indexed operations:
+\begin_inset Formula 
+\begin{gather*}
+\bigcup\nolimits_{i:I}A_{i}=\{x\mid\exists i:I\mid x:A_{i}\}\text{ and }\bigcap\nolimits_{i:I}A_{i}=\{x\mid\forall i:I\mid x:A_{i}\}.
+\end{gather*}
+
+\end_inset
+
+For intersection,
+ 
+\begin_inset Formula $I\neq\varnothing$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Minisec
+Indicator function
+\end_layout
+
+\begin_layout Definition
+Given a set 
+\begin_inset Formula $U$
+\end_inset
+
+ and a subset 
+\begin_inset Formula $A\subseteq U$
+\end_inset
+
+,
+ the 
+\emph on
+indicator function
+\emph default
+ of the latter is
+\begin_inset Formula 
+\[
+\mathds{1}_{A}:U\to\mathbb{B}\mid x\mapsto\mathds{1}_{A}(x)=\begin{cases}
+\top & \hphantom{\neg}x:A,\\
+\bot & \neg x:A.
+\end{cases}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The signature of a function 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ can be sketched with 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+def
+\end_layout
+
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+def f(x:
+ A,
+ /) -> B:
+ ...
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The particular boolean set 
+\begin_inset Formula $\mathbb{B}$
+\end_inset
+
+ is modelled in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ by the 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+bool
+\end_layout
+
+\end_inset
+
+ type,
+ which only allows the instances 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+True
+\end_layout
+
+\end_inset
+
+ as 
+\begin_inset Formula $\top$
+\end_inset
+
+ and 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+False
+\end_layout
+
+\end_inset
+
+ as 
+\begin_inset Formula $\bot$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+An indexed family of values in 
+\begin_inset Formula $A$
+\end_inset
+
+ with index set 
+\begin_inset Formula $I\subseteq\mathbb{N}$
+\end_inset
+
+ may have its values traversed in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ as a 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+typing.Iterable[A]
+\end_layout
+
+\end_inset
+
+.
+ This describes traversal,
+ not indexed access.
+\end_layout
+
+\begin_layout Standard
+Given universal 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+object
+\end_layout
+
+\end_inset
+
+,
+ the indicator function 
+\begin_inset Formula $\mathds{1}$
+\end_inset
+
+ is modelled by 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+isinstance
+\end_layout
+
+\end_inset
+
+,
+ whose signature includes the type 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+A
+\end_layout
+
+\end_inset
+
+ being tested:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+def isinstance(x:
+ object,
+ A:
+ type,
+ /) -> bool:
+ ...
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Cardinality
+\end_layout
+
+\begin_layout Definition
+Informally,
+ the cardinality of a set 
+\begin_inset Formula $S$
+\end_inset
+
+,
+ often denoted 
+\begin_inset Formula $|S|$
+\end_inset
+
+,
+ is the number of its members.
+ This number is the natural number 
+\begin_inset Formula $n:\mathbb{N}$
+\end_inset
+
+ when there is a one–to–one correspondence between the set 
+\begin_inset Formula $S$
+\end_inset
+
+ and the set 
+\begin_inset Formula $\mathbb{N}_{n}$
+\end_inset
+
+ of the first 
+\begin_inset Formula $n$
+\end_inset
+
+ natural numbers.
+ Also,
+\begin_inset Formula 
+\[
+\vert\varnothing\vert=0.
+\]
+
+\end_inset
+
+A set with the cardinality of a natural number is called a finite set,
+ which applies in both cases.
+ Otherwise,
+ one has an infinite set.
+ Under the axiom of choice,
+ having the same cardinality as a proper subset is a characteristic property of infinite sets:
+ a set is infinite if and only if it has the same cardinality as one of its proper subsets.
+\end_layout
+
+\begin_layout Definition
+Infinite sets may have the same cardinalities still;
+ given sets 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\vert A\vert=\vert B|$
+\end_inset
+
+ iff 
+\begin_inset Formula $\exists f:A\to B$
+\end_inset
+
+ bijective.
+\end_layout
+
+\begin_layout Subsubsection
+External operations
+\end_layout
+
+\begin_layout Standard
+In 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Internal-operations"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+,
+ all elements of sets produced by set operations belong to previously defined sets.
+ In this section,
+ other set operations are considered,
+ which produce sets whose elements can be outside all previously considered sets.
+\end_layout
+
+\begin_layout Minisec
+Cartesian product
+\end_layout
+
+\begin_layout Definition
+Given sets 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+,
+ their 
+\emph on
+Cartesian product
+\emph default
+ (or simply 
+\emph on
+product
+\emph default
+),
+ denoted 
+\begin_inset Formula $A\times B$
+\end_inset
+
+,
+ is the set of all ordered pairs 
+\begin_inset Formula $(a,b)$
+\end_inset
+
+ such that 
+\begin_inset Formula $a:A$
+\end_inset
+
+ and 
+\begin_inset Formula $b:B$
+\end_inset
+
+;
+ that is,
+\begin_inset Formula 
+\[
+A\times B=\{(a,b)\mid a:A\wedge b:B\}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The definition makes sense even if 
+\begin_inset Formula $A=B$
+\end_inset
+
+,
+ in which case we write 
+\begin_inset Formula $A\times A=A^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The graph of a function 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ is the set of all ordered pairs 
+\begin_inset Formula $(a,f(a))$
+\end_inset
+
+ as 
+\begin_inset Formula $a$
+\end_inset
+
+ ranged over all elements of 
+\begin_inset Formula $A$
+\end_inset
+
+.
+ It is a subset of the Cartesian product 
+\begin_inset Formula $A\times B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Definition
+Given an indexed family of sets 
+\begin_inset Formula $(A_{i})_{i\mathrel{:}I}$
+\end_inset
+
+,
+ the product
+\begin_inset Formula 
+\[
+\prod\nolimits_{i\mathrel{:}I}A_{i}
+\]
+
+\end_inset
+
+is the set of all indexed families of elements 
+\begin_inset Formula $(a_{i})_{i\mathrel{:}I}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall i:I\mid a_{i}:A_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For a set 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $n:\mathbb{N}$
+\end_inset
+
+,
+ its 
+\begin_inset Formula $n$
+\end_inset
+
+–th Cartesian power is
+\begin_inset Formula 
+\[
+A^{n}=\prod\nolimits^{n-1}_{i=0}A.
+\]
+
+\end_inset
+
+For 
+\begin_inset Formula $n=0$
+\end_inset
+
+,
+ the index set is empty,
+ so there is exactly one indexed family:
+ the empty tuple 
+\begin_inset Formula $()$
+\end_inset
+
+.
+ Thus
+\begin_inset Formula 
+\[
+A^{0}=\{()\}.
+\]
+
+\end_inset
+
+This singleton is independent of 
+\begin_inset Formula $A$
+\end_inset
+
+,
+ even when 
+\begin_inset Formula $A=\varnothing$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Definition
+For finite tuples,
+ denote concatenation by 
+\begin_inset Formula $+$
+\end_inset
+
+.
+ 
+\begin_inset Formula $\forall m,n:\mathbb{N}$
+\end_inset
+
+,
+ it gives the canonical bijection
+\begin_inset Formula 
+\[
+A^{m}\times A^{n}\to A^{m+n}\mid(x,y)\mapsto x+y,
+\]
+
+\end_inset
+
+where 
+\begin_inset Formula $x+y=(x_{0},...,x_{m-1},y_{0},...,y_{n-1})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The empty tuple is neutral:
+\begin_inset Formula 
+\[
+\forall x:\bigcup\nolimits_{n:\mathbb{N}}A^{n}\mid()+x=x=x+().
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The Cartesian product 
+\begin_inset Formula $A\times B$
+\end_inset
+
+ can be modelled in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ as 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+tuple[A,
+ B]
+\end_layout
+
+\end_inset
+
+.
+ For 
+\begin_inset Formula $A^{n}$
+\end_inset
+
+,
+ list 
+\begin_inset Formula $n$
+\end_inset
+
+ copies of 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+A
+\end_layout
+
+\end_inset
+
+ in the 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+tuple
+\end_layout
+
+\end_inset
+
+ annotation.
+ The annotation 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+tuple[A,
+ ...]
+\end_layout
+
+\end_inset
+
+ instead permits any finite length,
+ rather than a fixed 
+\begin_inset Formula $n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The empty tuple is written 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+()
+\end_layout
+
+\end_inset
+
+.
+ Tuple concatenation uses 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
++
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Minisec
+Set exponentiation
+\end_layout
+
+\begin_layout Definition
+Given sets 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+,
+ the 
+\emph on
+set exponentiation
+\emph default
+,
+ denoted 
+\begin_inset Formula $B^{A}$
+\end_inset
+
+,
+ is the set that has as elements all functions 
+\begin_inset Formula $A\rightarrow B$
+\end_inset
+
+,
+ i.e.:
+\begin_inset Formula 
+\[
+B^{A}=\{f:A\rightarrow B\}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Equivalently,
+ 
+\begin_inset Formula $B^{A}$
+\end_inset
+
+ can be viewed as the Cartesian product of a family,
+ indexed by 
+\begin_inset Formula $A$
+\end_inset
+
+,
+ of sets that are all equal to 
+\begin_inset Formula $B$
+\end_inset
+
+.
+ This explains the terminology and the notation,
+ since exponentiation with integer exponents is a product where all factors are equal to the base:
+\begin_inset Formula 
+\[
+B^{A}=\prod\nolimits_{a:A}B=\{(b_{a})_{a:A}\mid\forall a:A\mid b_{a}:B\}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Minisec
+Power set
+\end_layout
+
+\begin_layout Definition
+The power set 
+\begin_inset Formula $\mathcal{P}(A)$
+\end_inset
+
+ of a set 
+\begin_inset Formula $A$
+\end_inset
+
+ is the set of all subsets of 
+\begin_inset Formula $A$
+\end_inset
+
+,
+ which include 
+\begin_inset Formula $\varnothing$
+\end_inset
+
+ and 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+There is a natural bijection between the subsets 
+\begin_inset Formula $B$
+\end_inset
+
+ of 
+\begin_inset Formula $A$
+\end_inset
+
+ and their indicator functions 
+\begin_inset Formula $\mathds{1}_{B}:A\to\mathbb{B}$
+\end_inset
+
+,
+ by which
+\begin_inset Formula 
+\[
+\mathcal{P}(A)\cong\mathbb{B}^{A}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In particular,
+ given 
+\begin_inset Formula $\vert\mathbb{B}|=2$
+\end_inset
+
+,
+ if 
+\begin_inset Formula $A$
+\end_inset
+
+ is finite,
+ 
+\begin_inset Formula $\vert\mathbb{B}^{A}\vert=2^{\vert A\vert}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Relations
+\end_layout
+
+\begin_layout Standard
+In mathematics,
+ a binary relation denotes some kind of relationship between two objects in a set,
+ which may or may not hold.
+\end_layout
+
+\begin_layout Definition
+Given a set 
+\begin_inset Formula $X$
+\end_inset
+
+,
+ a binary relation 
+\begin_inset Formula $\bigcirc$
+\end_inset
+
+ over 
+\begin_inset Formula $X$
+\end_inset
+
+ is a set of ordered pairs of elements from 
+\begin_inset Formula $X$
+\end_inset
+
+,
+ formally 
+\begin_inset Formula $\bigcirc\subseteq X\times X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The statement 
+\begin_inset Formula $(a,b):\bigcirc$
+\end_inset
+
+ reads in infix notation as 
+\begin_inset Formula $a\bigcirc b$
+\end_inset
+
+.
+ The order of the elements is important;
+ if 
+\begin_inset Formula $a\neq b$
+\end_inset
+
+ the 
+\begin_inset Formula $b\bigcirc a$
+\end_inset
+
+ can be 
+\begin_inset Formula $\top$
+\end_inset
+
+ or 
+\begin_inset Formula $\bot$
+\end_inset
+
+ independently of 
+\begin_inset Formula $a\bigcirc b$
+\end_inset
+
+.
+ The complement of 
+\begin_inset Formula $\bigcirc$
+\end_inset
+
+ with the universal set 
+\begin_inset Formula $X\times X$
+\end_inset
+
+ is also a binary relation,
+ denoted 
+\begin_inset Formula $\cancel{\bigcirc}$
+\end_inset
+
+,
+ defined by
+\begin_inset Formula 
+\[
+\forall a,b:X\mid a\mathrel{\cancel{\bigcirc}}b=\neg(a\bigcirc b).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Naturally 
+\begin_inset Formula $\bigcirc\cap\cancel{\bigcirc}=\varnothing$
+\end_inset
+
+ and 
+\begin_inset Formula $\bigcirc\cup\cancel{\bigcirc}=X\times X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Being a subset of 
+\begin_inset Formula $X\times X$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\bigcirc$
+\end_inset
+
+ is equivalently identified by its corresponding indicator function 
+\begin_inset Formula $\mathds{1}_{\bigcirc}:X\times X\to\mathbb{B}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A relation 
+\begin_inset Formula $\bigcirc\subseteq X\times X$
+\end_inset
+
+ in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ is modelled around its corresponding indicator function 
+\begin_inset Formula $\mathds{1}_{\bigcirc}:X\times X\to\mathbb{B}$
+\end_inset
+
+ as:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+class X:
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+	def relate(self,
+ other:
+ X,
+ /) -> bool:
+\end_layout
+
+\begin_layout Plain Layout
+		...
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Equivalence relation
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+equivalence relation
+\emph default
+ 
+\begin_inset Formula $\mathord{\sim}$
+\end_inset
+
+ is a binary relation on a set 
+\begin_inset Formula $X$
+\end_inset
+
+ that is:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+reflexive 
+\begin_inset Formula $\forall a:X\mid a\sim a,$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+symmetric 
+\begin_inset Formula $\forall a,b:X\mid a\sim b\Longleftrightarrow b\sim a,$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+transitive 
+\begin_inset Formula $\forall a,b,c:X\mid a\sim b\wedge b\sim c\Longrightarrow a\sim c.$
+\end_inset
+
+
+\end_layout
+
+\end_deeper
+\begin_layout Definition
+\begin_inset Formula $X$
+\end_inset
+
+ together with the relation 
+\begin_inset Formula $\sim$
+\end_inset
+
+ is called a 
+\emph on
+setoid
+\emph default
+.
+\end_layout
+
+\begin_layout Standard
+The relation 
+\begin_inset Formula $\nsim$
+\end_inset
+
+ on a set 
+\begin_inset Formula $X$
+\end_inset
+
+ is 
+\emph on
+not
+\emph default
+ an equivalence relation (unless 
+\begin_inset Formula $X=\varnothing$
+\end_inset
+
+),
+ as,
+ contrary to an equivalence relation,
+ it is:
+\end_layout
+
+\begin_layout Description
+irreflexive 
+\begin_inset Formula $\forall a:X\mid\neg(a\nsim a),$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Minisec
+Related important definitions
+\end_layout
+
+\begin_layout Definition
+Given an equivalence relation 
+\begin_inset Formula $\sim$
+\end_inset
+
+ on 
+\begin_inset Formula $X$
+\end_inset
+
+ and 
+\begin_inset Formula $\forall a:X$
+\end_inset
+
+,
+\begin_inset Formula 
+\[
+[a]=\{x:X\mid x\sim a\}\subseteq X
+\]
+
+\end_inset
+
+is the equivalence class to which 
+\begin_inset Formula $a$
+\end_inset
+
+ belongs and is a representative of.
+\end_layout
+
+\begin_layout Standard
+All elements of 
+\begin_inset Formula $X$
+\end_inset
+
+ equivalent to each other are also elements of the same equivalence class.
+\begin_inset Formula 
+\[
+\forall b,c:X\mid(b\sim c\wedge[b]=[c])\vee(b\nsim c\wedge[b]\cap[c]=\varnothing)
+\]
+
+\end_inset
+
+Therefore element of 
+\begin_inset Formula $[a]$
+\end_inset
+
+ can be a representative of 
+\begin_inset Formula $[a]$
+\end_inset
+
+,
+ or more strongly,
+\begin_inset Formula 
+\[
+\forall a,b:X\mid a\sim b\Longleftrightarrow[a]=[b].
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+partition
+\emph default
+ of 
+\begin_inset Formula $X$
+\end_inset
+
+ is a set 
+\begin_inset Formula $\mathcal{S}$
+\end_inset
+
+ of nonempty subsets of 
+\begin_inset Formula $X$
+\end_inset
+
+,
+ such that every element of 
+\begin_inset Formula $X$
+\end_inset
+
+ is an element of a single element of 
+\begin_inset Formula $\mathcal{S}$
+\end_inset
+
+.
+ Each element of 
+\begin_inset Formula $\mathcal{S}$
+\end_inset
+
+ is a cell of the partition.
+ Moreover:
+\end_layout
+
+\begin_layout Itemize
+the elements of 
+\begin_inset Formula $\mathcal{S}$
+\end_inset
+
+ are pairwise disjoint,
+ or 
+\begin_inset Formula $\forall A,B:\mathcal{S}\mid A\neq B\Longrightarrow A\cap B=\varnothing,$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+and their union is 
+\begin_inset Formula $X$
+\end_inset
+
+,
+ or
+\begin_inset Formula 
+\[
+\bigcup\mathcal{S}=X.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The fundamental theorem of equivalence relations state that an equivalence relation 
+\begin_inset Formula $\sim$
+\end_inset
+
+ on a set 
+\begin_inset Formula $X$
+\end_inset
+
+ partitions 
+\begin_inset Formula $X$
+\end_inset
+
+ by its equivalence classes.
+\end_layout
+
+\begin_layout Definition
+The set of all equivalence classes of 
+\begin_inset Formula $X$
+\end_inset
+
+ by an equivalence relation 
+\begin_inset Formula $\sim$
+\end_inset
+
+,
+ denoted 
+\begin_inset Formula 
+\[
+X/\mathord{\sim}\coloneqq\{[x]\mid x:X\},
+\]
+
+\end_inset
+
+is the 
+\emph on
+quotient set
+\emph default
+ of 
+\begin_inset Formula $X$
+\end_inset
+
+ by 
+\begin_inset Formula $\sim$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+According to the fundamental theorem,
+ 
+\begin_inset Formula $X/\mathord{\sim}$
+\end_inset
+
+ is the partition of 
+\begin_inset Formula $X$
+\end_inset
+
+ generated by 
+\begin_inset Formula $\sim$
+\end_inset
+
+.
+ 
+\begin_inset Formula $\sim$
+\end_inset
+
+ induces 
+\begin_inset Formula $=$
+\end_inset
+
+ (equality) on 
+\begin_inset Formula $X/\mathord{\sim}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Equality 
+\begin_inset Formula $=$
+\end_inset
+
+ is a trivial equivalence relation that partitions a set 
+\begin_inset Formula $X$
+\end_inset
+
+ to its elements (as singletons),
+ as,
+ by definition,
+ every element in a set equals no other element in it.
+ For a family of sets 
+\begin_inset Formula $\mathcal{S}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $=$
+\end_inset
+
+ is an equivalence relation.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+An equivalence relation 
+\begin_inset Formula $\sim$
+\end_inset
+
+ on a set of representatives can be implemented in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ through 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+__eq__
+\end_layout
+
+\end_inset
+
+ or 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+__ne__
+\end_layout
+
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand inputminted
+filename "../../../src/addons/typing/relation/__init__.py"
+lstparams "language=Python,rangestartstringline={class Equivalence}"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The two defaults are mutually recursive:
+ implementing either method determines the other by Boolean negation.
+ Reflexivity,
+ symmetry and transitivity remain laws of the concrete implementation.
+\end_layout
+
+\begin_layout Standard
+With this interpretation,
+ the method 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+__eq__
+\end_layout
+
+\end_inset
+
+ tests equality of equivalence classes:
+\begin_inset Formula 
+\[
+\forall a,b:X\mid a\sim b\Longleftrightarrow[a]=[b].
+\]
+
+\end_inset
+
+Instances remain representatives in 
+\begin_inset Formula $X$
+\end_inset
+
+,
+ while equality is evaluated in 
+\begin_inset Formula $X/\mathord{\sim}$
+\end_inset
+
+.
+ No canonical representative need be selected.
+ Any other relation on the quotient must likewise be independent of the representatives.
+\end_layout
+
+\begin_layout Subsubsection
+Order
+\end_layout
+
+\begin_layout Standard
+In mathematics,
+ a partial order on a set is an arrangement such that,
+ for certain pairs of elements,
+ one precedes the other.
+\end_layout
+
+\begin_layout Minisec
+Partial
+\end_layout
+
+\begin_layout Standard
+The word partial is used to indicate that not every pair of elements needs to be comparable;
+ that is,
+ there may be pairs for which neither element precedes the other.
+ Partial orders thus generalize total orders,
+ in which every pair is comparable.
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+partial order
+\emph default
+ 
+\begin_inset Formula $\mathord{\leq}$
+\end_inset
+
+ is a binary relation on a set 
+\begin_inset Formula $X$
+\end_inset
+
+ that is:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+reflexive 
+\begin_inset Formula $\forall a:X\mid a\leq a,$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+antisymmetric 
+\begin_inset Formula $\forall a,b:X\mid a\leq b\wedge b\leq a\Longrightarrow a=b,$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+transitive 
+\begin_inset Formula $\forall a,b,c:X\mid a\leq b\wedge b\leq c\Longrightarrow a\leq c.$
+\end_inset
+
+
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+A 
+\emph on
+partially ordered set
+\emph default
+ (
+\emph on
+poset
+\emph default
+ for short) is a set 
+\begin_inset Formula $X$
+\end_inset
+
+ (called the ground set of the order) equipped with a partial order.
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $R$
+\end_inset
+
+ be a set of representatives equipped with an equivalence relation 
+\begin_inset Formula $\sim$
+\end_inset
+
+.
+ A reflexive,
+ transitive relation 
+\begin_inset Formula $\lesssim$
+\end_inset
+
+ on 
+\begin_inset Formula $R$
+\end_inset
+
+ induces a partial order 
+\begin_inset Formula $\leq$
+\end_inset
+
+ on 
+\begin_inset Formula $X=R/\mathord{\sim}$
+\end_inset
+
+ provided
+\begin_inset Formula 
+\[
+\forall a,b:R\mid a\sim b\Longleftrightarrow a\lesssim b\wedge b\lesssim a.
+\]
+
+\end_inset
+
+The quotient order is defined by
+\begin_inset Formula 
+\[
+\forall a,b:R\mid[a]\leq[b]\Longleftrightarrow a\lesssim b.
+\]
+
+\end_inset
+
+This order is independent of representatives.
+ When 
+\begin_inset Formula $\sim$
+\end_inset
+
+ is equality on 
+\begin_inset Formula $R$
+\end_inset
+
+,
+ the quotient identifies with 
+\begin_inset Formula $R$
+\end_inset
+
+ itself.
+\end_layout
+
+\begin_layout Standard
+We use one partial–order interface on representatives,
+ with equivalence as equality of the represented values.
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+strict partial order
+\emph default
+ 
+\begin_inset Formula $<$
+\end_inset
+
+ is a binary relation on 
+\begin_inset Formula $X$
+\end_inset
+
+ that is:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+irreflexive 
+\begin_inset Formula $\forall a:X\mid a\nless a,$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+transitive 
+\begin_inset Formula $\forall a,b,c:X\mid a<b\wedge b<c\Longrightarrow a<c.$
+\end_inset
+
+
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+For the quotient order above,
+ strict comparison is given by
+\begin_inset Formula 
+\[
+\forall a,b:R\mid[a]<[b]\Longleftrightarrow a\lesssim b\wedge a\nsim b.
+\]
+
+\end_inset
+
+On representatives,
+ we use the same comparison symbols,
+ with equivalence in place of value equality.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Comparison of representatives in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ uses 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+__eq__
+\end_layout
+
+\end_inset
+
+ and 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+__ne__
+\end_layout
+
+\end_inset
+
+ for equality and inequality of their equivalence classes.
+ The following interface implements the partial order 
+\begin_inset Formula $\leq$
+\end_inset
+
+ on those classes:
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand inputminted
+filename "../../../src/addons/typing/relation/order.py"
+lstparams "language=Python,rangestartstringline={class Partial},rangestopbeforestringline={class Total}"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The weak comparisons form a converse cycle.
+ Implementing either one grounds the remaining defaults:
+ equality is mutual weak comparison,
+ and the strict comparisons exclude equivalent operands.
+\end_layout
+
+\begin_layout Minisec
+Total
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+total order
+\emph default
+ 
+\begin_inset Formula $\leq$
+\end_inset
+
+ is a partial order on some set 
+\begin_inset Formula $X$
+\end_inset
+
+ in which any two elements are comparable,
+ or that is:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+strongly
+\begin_inset space ~
+\end_inset
+
+connected 
+\begin_inset Formula $\forall a,b:X\mid a\leq b\vee b\leq a.$
+\end_inset
+
+
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+Note that,
+ reflexivity in total orders follows from strong connectivity.
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+strict total order
+\emph default
+ 
+\begin_inset Formula $<$
+\end_inset
+
+ is a strict partial order on a set 
+\begin_inset Formula $X$
+\end_inset
+
+ in which any two distinct elements are comparable,
+ or that is:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+connected 
+\begin_inset Formula $\forall a,b:X\mid a\neq b\Longrightarrow a<b\vee b<a.$
+\end_inset
+
+
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+A total order 
+\begin_inset Formula $\leq$
+\end_inset
+
+ on a set 
+\begin_inset Formula $X$
+\end_inset
+
+ implies a strict total order 
+\begin_inset Formula $<$
+\end_inset
+
+ by
+\begin_inset Formula 
+\[
+\forall a,b:X\mid a<b\Longleftrightarrow a\leq b\wedge a\neq b\Longleftrightarrow\neg(b\leq a).
+\]
+
+\end_inset
+
+The negated form relies on totality;
+ it is not valid for incomparable classes in a partial order.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A total order 
+\begin_inset Formula $\leq$
+\end_inset
+
+ uses the same comparison interface in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+,
+ but satisfies the stronger law of comparability.
+ This law permits the strict comparison 
+\begin_inset Formula $<$
+\end_inset
+
+ and its converse to be expressed by negating the corresponding weak comparisons:
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand inputminted
+filename "../../../src/addons/typing/relation/order.py"
+lstparams "language=Python,rangestartstringline={class Total}"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This specialization inherits the weak–comparison cycle;
+ implementing either weak comparison still suffices.
+\end_layout
+
+\begin_layout Minisec
+Extrema
+\end_layout
+
+\begin_layout Definition
+A poset can have at most one greatest and one least element:
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+An element 
+\begin_inset Formula $\max X:X$
+\end_inset
+
+ is the greatest element iff 
+\begin_inset Formula $\forall a:X\mid a\leq\max X,$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+An element 
+\begin_inset Formula $\min X:X$
+\end_inset
+
+ is the least element iff 
+\begin_inset Formula $\forall a:X\mid\min X\leq a.$
+\end_inset
+
+
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+For a nonempty family of sets 
+\begin_inset Formula $\mathcal{S}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\subseteq$
+\end_inset
+
+ is a partial order with 
+\begin_inset Formula $\subset$
+\end_inset
+
+ its strict partial order counterpart,
+ with
+\begin_inset Formula 
+\[
+\min\mathcal{S}=\bigcap\mathcal{S}\text{ and }\max\mathcal{S}=\bigcup\mathcal{S},
+\]
+
+\end_inset
+
+if these sets respectively (and independently) belong to the family.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.6ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We next construct a 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ numeric 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+type
+\end_layout
+
+\end_inset
+
+ named 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+Dist
+\end_layout
+
+\end_inset
+
+.
+ Its carrier is motivated by the quotient constructions of the integers and rational numbers,
+ beginning with the natural numbers
+\begin_inset Formula 
+\[
+\mathbb{N}=\{0,1,2,\ldots\}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The set of integers 
+\begin_inset Formula $\mathbb{Z}$
+\end_inset
+
+ can be constructed from pairs of natural numbers,
+ interpreted as formal differences.
+ Define 
+\begin_inset Formula $\mathord{\sim}$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathbb{N}\times\mathbb{N}$
+\end_inset
+
+ by
+\begin_inset Formula 
+\[
+\forall(a,b),(a^{\prime},b^{\prime}):\mathbb{N}\times\mathbb{N}\mid(a,b)\sim(a^{\prime},b^{\prime})\Longleftrightarrow a+b^{\prime}=a^{\prime}+b.
+\]
+
+\end_inset
+
+Equivalent pairs represent the same integer.
+ Each class has a unique representative with at least one zero component,
+ and
+\begin_inset Formula 
+\[
+\mathbb{Z}=(\mathbb{N}\times\mathbb{N})/\mathord{\sim}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Similarly,
+ let 
+\begin_inset Formula $\mathbb{Z}^{*}$
+\end_inset
+
+ be the non–zero integers.
+ Rational numbers are represented by pairs in 
+\begin_inset Formula $\mathbb{Z}\times\mathbb{Z}^{*}$
+\end_inset
+
+.
+ Define 
+\begin_inset Formula $\sim$
+\end_inset
+
+ by
+\begin_inset Formula 
+\[
+\forall(a,b),(a^{\prime},b^{\prime}):\mathbb{Z}\times\mathbb{Z}^{*}\mid(a,b)\sim(a^{\prime},b^{\prime})\Longleftrightarrow ab^{\prime}=a^{\prime}b,
+\]
+
+\end_inset
+
+so that
+\begin_inset Formula 
+\[
+\mathbb{Q}=(\mathbb{Z}\times\mathbb{Z}^{*})/\mathord{\sim}.
+\]
+
+\end_inset
+
+The non–zero second component ensures that each pair represents a defined rational number.
+\end_layout
+
+\begin_layout Standard
+For the numeric carrier considered here,
+ write 
+\begin_inset Formula $\mathbb{N}^{*}=\mathbb{N}\setminus\{0\}$
+\end_inset
+
+.
+ The positive rational numbers have the representation
+\begin_inset Formula 
+\[
+\mathbb{Q}^{+}=(\mathbb{N}^{*}\times\mathbb{N}^{*})/\mathord{\sim}.
+\]
+
+\end_inset
+
+Allowing a zero numerator gives the non–negative rationals 
+\begin_inset Formula $(\mathbb{N}\times\mathbb{N}^{*})/\mathord{\sim}$
+\end_inset
+
+.
+ Allowing a zero denominator adjoins a single class denoted 
+\begin_inset Formula $\infty$
+\end_inset
+
+,
+ represented by every pair 
+\begin_inset Formula $(a,0)$
+\end_inset
+
+ with 
+\begin_inset Formula $a:\mathbb{N}^{*}$
+\end_inset
+
+.
+ Applying the same cross–product relation to non–zero pairs gives the extended non–negative rational numbers:
+\begin_inset Formula 
+\[
+\bar{\mathbb{Q}}^{+}=(\mathbb{N}\times\mathbb{N})^{*}/\mathord{\sim},
+\]
+
+\end_inset
+
+where 
+\begin_inset Formula $(\mathbb{N}\times\mathbb{N})^{*}$
+\end_inset
+
+ excludes 
+\begin_inset Formula $(0,0)$
+\end_inset
+
+,
+ because the cross–product equivalence would relate it to every pair and fail transitivity.
+\end_layout
+
+\begin_layout Standard
+As a separate input convention,
+ a constructor may replace 
+\begin_inset Formula $(0,0)$
+\end_inset
+
+ by 
+\begin_inset Formula $(1,1)$
+\end_inset
+
+ before constructing a value.
+ The input pair is not itself a representative in the quotient;
+ this convention does not alter fraction equivalence.
+ This quotient is the carrier of the numeric type to be developed in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+:
+\end_layout
+
+\end_body
+\end_document

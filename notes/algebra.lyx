@@ -1,0 +1,1281 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrartcl
+\begin_preamble
+\input{preamble.tex}
+\end_preamble
+\use_default_options true
+\master main.lyx
+\begin_modules
+fix-cm
+fixme
+theorems-ams-bytype
+theorems-sec-bytype
+eqs-within-sections
+\end_modules
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "ADOBESourceCodePro" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf5
+\output_sync 1
+\bibtex_command biber
+\index_command default
+\float_placement H
+\float_alignment center
+\paperfontsize 9
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine biblatex
+\cite_engine_type authoryear
+\biblio_style plain
+\biblio_options maxbibnames=99
+\biblatex_bibstyle numeric
+\biblatex_citestyle numeric
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\crossref_package refstyle
+\use_formatted_ref 0
+\use_minted 1
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor black
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #006600
+\end_index
+\leftmargin 0.75in
+\topmargin 1in
+\rightmargin 0.75in
+\bottommargin 1in
+\headheight 0.5in
+\headsep 0.5in
+\footskip 0.5in
+\columnsep 0.25in
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation skip
+\defskip halfline
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 1
+\papercolumns 1
+\papersides 1
+\paperpagestyle headings
+\tablestyle No_Borders
+\listings_params "style=colorful,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4,stripnl=true,linenos=true,numbersep=10pt"
+\bullet 1 0 9 -1
+\bullet 3 0 7 -1
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\arity}{\operatorname{arity}}
+{\mathrm{arity}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Algebra
+\end_layout
+
+\begin_layout Definition
+Given a set 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $n:\mathbb{N}$
+\end_inset
+
+,
+ an 
+\emph on
+
+\begin_inset Formula $n$
+\end_inset
+
+–ary operator
+\emph default
+ on 
+\begin_inset Formula $A$
+\end_inset
+
+ —
+ with 
+\begin_inset Formula $\arity f=n$
+\end_inset
+
+ —
+ is a function of the form 
+\begin_inset Formula $f:A^{n}\to A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Special operator cases include nullary operators (
+\begin_inset Formula $n=0$
+\end_inset
+
+),
+ unary operators (
+\begin_inset Formula $n=1$
+\end_inset
+
+) and binary operators (
+\begin_inset Formula $n=2$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+Binary operators are usually written using infix notation such as 
+\begin_inset Formula $x\bullet y$
+\end_inset
+
+ rather than functional notation of the form 
+\begin_inset Formula $f(x,y)$
+\end_inset
+
+,
+ thus we also write 
+\begin_inset Formula $\bullet:A\times A\to A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+An 
+\emph on
+arbitr-ary
+\emph default
+ or 
+\emph on
+variadic operator
+\emph default
+ on 
+\begin_inset Formula $A$
+\end_inset
+
+ is a function of the form
+\begin_inset Formula 
+\[
+f:\bigcup\nolimits_{n:\mathbb{N}}A^{n}\to A,
+\]
+
+\end_inset
+
+for which no single arity is fixed.
+\end_layout
+
+\begin_layout Definition
+Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set equipped with a family 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ of operators.
+ A subset 
+\begin_inset Formula $B\subseteq A$
+\end_inset
+
+ is said to be 
+\emph on
+closed
+\emph default
+ under these operators if each operator sends every tuple in its domain with entries in 
+\begin_inset Formula $B$
+\end_inset
+
+ back into 
+\begin_inset Formula $B$
+\end_inset
+
+:
+\begin_inset Formula 
+\[
+\forall f:\mathcal{F}\mid f\Big(\dom f\cap\bigcup\nolimits_{n:\mathbb{N}}B^{n}\Big)\subseteq B.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Since 
+\begin_inset Formula $A$
+\end_inset
+
+ is closed and intersections of closed subsets are closed,
+ every 
+\begin_inset Formula $B\subseteq A$
+\end_inset
+
+ has a smallest closed superset,
+ its 
+\emph on
+closure
+\emph default
+ 
+\begin_inset Formula $\bar{B}$
+\end_inset
+
+:
+\begin_inset Formula 
+\[
+\bar{B}=\bigcap\{C\subseteq A\mid B\subseteq C\land C\text{ is closed}\}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Note that 
+\begin_inset Formula $\forall B\subseteq A\mid B\text{ closed}\Longleftrightarrow\bar{B}=B$
+\end_inset
+
+,
+ and 
+\begin_inset Formula $\bar{A}=A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Shaded
+position "t"
+hor_pos "c"
+has_inner_box 0
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width ""
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "default"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+In what follows,
+ symbols —
+ like 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ —
+ relative to a set 
+\begin_inset Formula $A$
+\end_inset
+
+ will be defined,
+ and a distinction with a subscript —
+ like 
+\begin_inset Formula $\bullet_{A}$
+\end_inset
+
+ —
+ will be used whenever necessary,
+ but otherwise avoided,
+ for simplicity and without loss of generality.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+An operation in 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+python
+\end_layout
+
+\end_inset
+
+ is also written as a method.
+\end_layout
+
+\begin_layout Standard
+A unary operator can be written as an instance method whose sole operand is 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+self
+\end_layout
+
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+class X:
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+	def unary(self) -> typing.Self:
+\end_layout
+
+\begin_layout Plain Layout
+		...
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Alternatively,
+ the method can be decorated as a 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+@property
+\end_layout
+
+\end_inset
+
+ to expose the result through attribute access rather than a method call.
+\end_layout
+
+\begin_layout Standard
+A binary operator correspondingly:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+class X:
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+	def binary(self,
+ other:
+ X) -> typing.Self:
+\end_layout
+
+\begin_layout Plain Layout
+		...
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A nullary operator takes no instance operand,
+ so it can be written as a 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+@classmethod
+\end_layout
+
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline false
+status open
+
+\begin_layout Plain Layout
+class X:
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+	@classmethod
+\end_layout
+
+\begin_layout Plain Layout
+	def nullary(cls) -> typing.Self:
+\end_layout
+
+\begin_layout Plain Layout
+		...
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A fixed nullary value can instead be stored as 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+X.nullary
+\end_layout
+
+\end_inset
+
+,
+ assigned after the definition of 
+\begin_inset listings
+lstparams "language=Python,fontfamily=tt,fontsize={\small},breaklines=true,tabsize=4"
+inline true
+status open
+
+\begin_layout Plain Layout
+X
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Sets with a single operation
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+magma
+\emph default
+ is set 
+\begin_inset Formula $M$
+\end_inset
+
+ with a binary operation
+\begin_inset Formula 
+\[
+\bullet:M\times M\to M\mid(a,b)\mapsto a\bullet b
+\]
+
+\end_inset
+
+that 
+\begin_inset Formula $M$
+\end_inset
+
+ is closed under:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+closure 
+\begin_inset Formula $\forall a,b:M\mid a\bullet b:M$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Minisec
+Morphisms
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+homorphism
+\emph default
+ of magmas is a function 
+\begin_inset Formula $f$
+\end_inset
+
+ of magmas that preserves the binary operation:
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+\begin_inset Formula $\forall x,y:\dom f\mid f(x\bullet_{\dom f}y)=f(x)\bullet_{\codom f}f(y)$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+Special types of a homomorphism 
+\begin_inset Formula $f$
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f$
+\end_inset
+
+ is a 
+\emph on
+monomorphism
+\emph default
+ if 
+\begin_inset Formula $f$
+\end_inset
+
+ is injective.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f$
+\end_inset
+
+ is an 
+\emph on
+epimorphism
+\emph default
+ if 
+\begin_inset Formula $f$
+\end_inset
+
+ is surjective.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f$
+\end_inset
+
+ is an isomorphism if 
+\begin_inset Formula $f$
+\end_inset
+
+ is bijective.
+\end_layout
+
+\begin_layout Standard
+For a homomorphism 
+\begin_inset Formula $f:M\to N$
+\end_inset
+
+,
+ the image 
+\begin_inset Formula $f(M)$
+\end_inset
+
+ inherits the operation of 
+\begin_inset Formula $N$
+\end_inset
+
+,
+ since 
+\begin_inset Formula $f(x)\bullet_{N}f(y)=f(x\bullet_{M}y)$
+\end_inset
+
+.
+ If 
+\begin_inset Formula $f$
+\end_inset
+
+ is injective,
+ the same equation shows that its inverse on 
+\begin_inset Formula $f(M)$
+\end_inset
+
+ is a homomorphism.
+ In particular,
+ the inverse of an isomorphism is an isomorphism.
+\end_layout
+
+\begin_layout Standard
+When 
+\begin_inset Formula $\dom f=\codom f$
+\end_inset
+
+ specifically:
+\end_layout
+
+\begin_layout Itemize
+a homomorphism is called an 
+\emph on
+endomorphism
+\emph default
+.
+\end_layout
+
+\begin_layout Itemize
+an isomorphism is called an 
+\emph on
+automorphism
+\emph default
+.
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+semigroup
+\emph default
+ is a magma 
+\begin_inset Formula $S$
+\end_inset
+
+ the operation 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ of which is:
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+associative 
+\begin_inset Formula $\forall a,b,c:S\mid(a\bullet b)\bullet c=a\bullet b\bullet c=a\bullet(b\bullet c)$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+More succinctly,
+ a semigroup is an associative magma.
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+semigroup congruence
+\emph default
+ 
+\begin_inset Formula $\sim$
+\end_inset
+
+ is an equivalence relation on a semigroup 
+\begin_inset Formula $S$
+\end_inset
+
+ that is compatible with the semigroup operation 
+\begin_inset Formula $\bullet$
+\end_inset
+
+.
+ That is,
+ 
+\begin_inset Formula $\forall a,a^{\prime},b,b^{\prime}:S\mid a\sim b\wedge a^{\prime}\sim b^{\prime}\Longrightarrow a\bullet a^{\prime}\sim b\bullet b^{\prime}$
+\end_inset
+
+ .
+\end_layout
+
+\begin_layout Definition
+Like any equivalence relation,
+ a semigroup congruence 
+\begin_inset Formula $\sim$
+\end_inset
+
+ induces congruence classes,
+ 
+\begin_inset Formula 
+\[
+\forall a:S\mid[a]=\{x:S\mid x\sim a\},
+\]
+
+\end_inset
+
+and the semigroup operation 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ induces a binary operation 
+\begin_inset Formula $\bullet_{\sim}$
+\end_inset
+
+ on the congruence classes.
+ 
+\begin_inset Formula 
+\[
+\forall a,b:S\mid[a]\bullet_{\sim}[b]=[a\bullet b].
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore,
+ the set of all congruence classes of 
+\begin_inset Formula $\sim$
+\end_inset
+
+ forms a semigroup with 
+\begin_inset Formula $\bullet_{\sim}$
+\end_inset
+
+,
+ called the 
+\emph on
+quotient semigroup
+\emph default
+,
+ denoted 
+\begin_inset Formula $S/\mathord{\sim}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+A subset 
+\begin_inset Formula $A$
+\end_inset
+
+ of a semigroup 
+\begin_inset Formula $S$
+\end_inset
+
+,
+ is a 
+\emph on
+subsemigroup
+\emph default
+ iff 
+\begin_inset Formula $A$
+\end_inset
+
+ is closed under 
+\begin_inset Formula $\bullet$
+\end_inset
+
+,
+ or
+\begin_inset Formula $\bar{A}=A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+monoid
+\emph default
+ is a semigroup 
+\begin_inset Formula $M$
+\end_inset
+
+ the operation 
+\begin_inset Formula $\bullet_{M}$
+\end_inset
+
+ of which (additionally) has
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+identity
+\begin_inset space ~
+\end_inset
+
+element 
+\begin_inset Formula $\exists!\mathds{1}:M\mid\forall a:M\mid\mathds{1}\bullet a=a=a\bullet\mathds{1}$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+In other words,
+ a monoid is a semigroup with a (unique)
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Let 
+\begin_inset Formula $\mathds{1},\mathds{1}^{\prime}:M$
+\end_inset
+
+ both be identity elements.
+ Then
+\begin_inset Formula 
+\[
+\mathds{1}^{\prime}=\mathds{1}^{\prime}\bullet\mathds{1}=\mathds{1}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ identity element.
+\end_layout
+
+\begin_layout Standard
+A 
+\emph on
+submonoid
+\emph default
+ of a monoid 
+\begin_inset Formula $M$
+\end_inset
+
+ is a subset 
+\begin_inset Formula $N\subseteq M$
+\end_inset
+
+ that is closed under the monoid operation 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathds{1}:N$
+\end_inset
+
+.
+ In this case,
+ 
+\begin_inset Formula $N$
+\end_inset
+
+ is a monoid under the binary operation 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ inherited from 
+\begin_inset Formula $M$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+A 
+\emph on
+monoid homomorphism
+\emph default
+ 
+\begin_inset Formula $f$
+\end_inset
+
+ is a semigroup homomorphism for which
+\begin_inset Formula 
+\[
+f(\mathds{1}_{\dom f})=\mathds{1}_{\codom f}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Definition
+A 
+\emph on
+group
+\emph default
+ is a monoid 
+\begin_inset Formula $G$
+\end_inset
+
+ the operation 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ of which (additionally) supports
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+inverse
+\begin_inset space ~
+\end_inset
+
+elements 
+\begin_inset Formula $\forall a:G\mid\exists!\neg a:G\mid a\bullet\neg a=\mathds{1}=\neg a\bullet a$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+In other words,
+ a group is a monoid for which every element admits a (unique)
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Formula $\forall a:G$
+\end_inset
+
+,
+ let 
+\begin_inset Formula $a^{\prime},a^{\prime\prime}:G$
+\end_inset
+
+ be inverse elements of 
+\begin_inset Formula $a$
+\end_inset
+
+.
+ Then,
+\begin_inset Formula 
+\[
+a^{\prime\prime}=a^{\prime\prime}\bullet\mathds{1}=a^{\prime\prime}\bullet(a\bullet a^{\prime})=(a^{\prime\prime}\bullet a)\bullet a^{\prime}=\mathds{1}\bullet a^{\prime}=a^{\prime}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ inverse element.
+\end_layout
+
+\begin_layout Standard
+Note that 
+\begin_inset Formula $\neg\mathds{1}=\mathds{1}$
+\end_inset
+
+,
+ and,
+ by uniqueness of the inverse element,
+\begin_inset Formula 
+\[
+\forall a\in G\mid\neg\neg a=a.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A subgroup of a group 
+\begin_inset Formula $G$
+\end_inset
+
+ is a subset 
+\begin_inset Formula $H\subseteq G$
+\end_inset
+
+ that is closed under the group operation 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ and under the inverse,
+ meaning that 
+\begin_inset Formula $\forall a:H\mid\neg a:H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Note that 
+\begin_inset Formula $\mathds{1}:H$
+\end_inset
+
+,
+ because that is already implied by closure of 
+\begin_inset Formula $H$
+\end_inset
+
+ on both 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ and 
+\begin_inset Formula $\neg$
+\end_inset
+
+,
+ as 
+\begin_inset Formula $\mathds{1}=a\bullet\neg a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+A nonempty subset 
+\begin_inset Formula $H$
+\end_inset
+
+ of a group 
+\begin_inset Formula $G$
+\end_inset
+
+ is a subgroup of 
+\begin_inset Formula $G$
+\end_inset
+
+ iff 
+\begin_inset Formula $\forall a,b:H\mid a\bullet\neg b:H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Definition
+A group
+\emph on
+ homomorphism
+\emph default
+ 
+\begin_inset Formula $f:G\to H$
+\end_inset
+
+ is a semigroup homomorphism.
+\end_layout
+
+\begin_layout Standard
+For a group homomorphism 
+\begin_inset Formula $f$
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f(\mathds{1}_{\dom f})=\mathds{1}_{\codom f}$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall a:\dom f\mid f(\neg_{\dom f}a)=\neg_{\codom f}f(a).$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The identity map 
+\begin_inset Formula $\id_{G}$
+\end_inset
+
+ is an automorphism of 
+\begin_inset Formula $G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The set 
+\begin_inset Formula $\varPhi_{G}$
+\end_inset
+
+ of all automorphisms (homomorphisms with an inverse) on a group 
+\begin_inset Formula $G$
+\end_inset
+
+,
+ form a group under the operation of function composition 
+\begin_inset Formula $\circ:\varPhi_{G}\times\varPhi_{G}\to\varPhi_{G}$
+\end_inset
+
+,
+ with identity element the identity homomorphism 
+\begin_inset Formula $\id_{G}$
+\end_inset
+
+ and their inverse homomorphism as their inverse element.
+\end_layout
+
+\begin_layout Definition
+An abelian group 
+\begin_inset Formula $G$
+\end_inset
+
+ if a group the operation 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ of which (additionally) is
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+commutiative 
+\begin_inset Formula $\forall a,b:G\mid a\bullet b=b\bullet a$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+\begin_inset Box Shaded
+position "t"
+hor_pos "c"
+has_inner_box 0
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width ""
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "default"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+All definitions around a single operation on a set are factually independent from one another,
+ and various other combinations lead to other algebraic structures,
+ however they are really seen outside the algebraic ladder presented here.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document
